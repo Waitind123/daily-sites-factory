@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T16:46:21.904Z",
+  "updatedAt": "2026-12-12T19:11:35.015Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -12203,11 +12203,49 @@
             "ba3cd319-8701-420f-bc51-76163c722132": 1,
             "47c2fda7-0b57-4b2f-842d-706941c8f328": 1
           }
+        },
+        "2026-12-12": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "a2a229bb-7aa0-44cd-8447-c274b652b4d3"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "desktop": 1
+            },
+            "locales": {
+              "en": 1
+            },
+            "timezones": {
+              "America/New_York": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "3": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "a2a229bb-7aa0-44cd-8447-c274b652b4d3": 1
+          }
         }
       },
       "totals": {
-        "pv": 2,
-        "uv": 2,
+        "pv": 3,
+        "uv": 3,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -12224,7 +12262,10 @@
         "guideCount": 1,
         "lastChecked": "2026-12-12T16:45:18.101Z",
         "score": 90
-      }
+      },
+      "knownVisitors": [
+        "a2a229bb-7aa0-44cd-8447-c274b652b4d3"
+      ]
     },
     "email-pulse": {
       "url": "https://email-pulse.vercel.app",
@@ -25291,6 +25332,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "a2a229bb-7aa0-44cd-8447-c274b652b4d3",
+      "siteId": "dunning-pulse",
+      "firstSeen": "2026-12-12T19:11:34.574Z",
+      "lastSeen": "2026-12-12T19:11:34.574Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/New_York"
+    },
     {
       "visitorId": "3122cc0f-2bbf-4ce9-ae67-e20554aa8315",
       "siteId": "indie-tools",
