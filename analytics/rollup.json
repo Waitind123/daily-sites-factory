@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T22:06:20.282Z",
+  "updatedAt": "2026-12-12T22:59:12.399Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -17540,11 +17540,49 @@
           "visitorHits": {
             "c80527ef-bb45-4430-9fe8-b0c9fd8f3a78": 1
           }
+        },
+        "2026-12-12": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "ae5f5b47-981d-4023-b1e6-04e6062dda0d"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/guide/cross-platform-pain-radar-indie-hackers": 1
+            },
+            "devices": {
+              "desktop": 1
+            },
+            "locales": {
+              "en": 1
+            },
+            "timezones": {
+              "UTC": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "6": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "ae5f5b47-981d-4023-b1e6-04e6062dda0d": 1
+          }
         }
       },
       "totals": {
-        "pv": 12,
-        "uv": 12,
+        "pv": 13,
+        "uv": 13,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -17561,7 +17599,10 @@
         "guideCount": 1,
         "lastChecked": "2026-12-12T16:45:41.334Z",
         "score": 90
-      }
+      },
+      "knownVisitors": [
+        "ae5f5b47-981d-4023-b1e6-04e6062dda0d"
+      ]
     },
     "pay-once-pulse": {
       "url": "https://pay-once-pulse.vercel.app",
@@ -25418,6 +25459,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "ae5f5b47-981d-4023-b1e6-04e6062dda0d",
+      "siteId": "pain-radar",
+      "firstSeen": "2026-12-12T22:59:12.048Z",
+      "lastSeen": "2026-12-12T22:59:12.048Z",
+      "pageviews": 1,
+      "path": "/guide/cross-platform-pain-radar-indie-hackers",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "UTC"
+    },
     {
       "visitorId": "35d5aba5-2a24-418b-a020-044bb3b0cc99",
       "siteId": "habit-tracker",
