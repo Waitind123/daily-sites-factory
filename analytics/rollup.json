@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T13:25:42.330Z",
+  "updatedAt": "2026-12-13T15:13:44.983Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -17069,47 +17069,50 @@
           }
         },
         "2026-12-13": {
-          "pv": 1,
-          "uv": 1,
+          "pv": 2,
+          "uv": 2,
           "trial": 0,
           "checkout": 0,
           "purchase": 0,
           "visitors": [
-            "24c5b658-e3fa-4957-ad7d-c7aa03c6be05"
+            "24c5b658-e3fa-4957-ad7d-c7aa03c6be05",
+            "27d0e7e2-22fd-4713-9307-cc2c59aa575f"
           ],
           "audience": {
             "referrers": {
-              "直接访问": 1
+              "直接访问": 2
             },
             "paths": {
-              "/": 1
+              "/": 2
             },
             "devices": {
-              "desktop": 1
+              "desktop": 2
             },
             "locales": {
-              "en": 1
+              "en": 2
             },
             "timezones": {
-              "America/New_York": 1
+              "America/New_York": 2
             },
             "utmSources": {},
             "hours": {
-              "21": 1
+              "21": 1,
+              "23": 1
             },
             "visitorTypes": {
-              "new": 1,
+              "new": 2,
               "returning": 0
             }
           },
           "visitorHits": {
-            "24c5b658-e3fa-4957-ad7d-c7aa03c6be05": 1
+            "24c5b658-e3fa-4957-ad7d-c7aa03c6be05": 1,
+            "27d0e7e2-22fd-4713-9307-cc2c59aa575f": 1
           }
         }
       },
       "totals": {
-        "pv": 11,
-        "uv": 11,
+        "pv": 12,
+        "uv": 12,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -17130,7 +17133,8 @@
       "knownVisitors": [
         "c5a6e629-4c90-4b40-abfc-48ffeebf0391",
         "f55e0e1f-6261-4d49-86ba-780e81a84577",
-        "24c5b658-e3fa-4957-ad7d-c7aa03c6be05"
+        "24c5b658-e3fa-4957-ad7d-c7aa03c6be05",
+        "27d0e7e2-22fd-4713-9307-cc2c59aa575f"
       ]
     },
     "og-image-studio": {
@@ -25672,6 +25676,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "27d0e7e2-22fd-4713-9307-cc2c59aa575f",
+      "siteId": "nomad-cities",
+      "firstSeen": "2026-12-13T15:13:44.566Z",
+      "lastSeen": "2026-12-13T15:13:44.566Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/New_York"
+    },
     {
       "visitorId": "health-watch-1797168342060",
       "siteId": "feature-vote",
