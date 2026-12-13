@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T09:52:31.708Z",
+  "updatedAt": "2026-12-13T13:23:12.178Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -17063,11 +17063,49 @@
             "c5a6e629-4c90-4b40-abfc-48ffeebf0391": 1,
             "f55e0e1f-6261-4d49-86ba-780e81a84577": 1
           }
+        },
+        "2026-12-13": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "24c5b658-e3fa-4957-ad7d-c7aa03c6be05"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "desktop": 1
+            },
+            "locales": {
+              "en": 1
+            },
+            "timezones": {
+              "America/New_York": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "21": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "24c5b658-e3fa-4957-ad7d-c7aa03c6be05": 1
+          }
         }
       },
       "totals": {
-        "pv": 10,
-        "uv": 10,
+        "pv": 11,
+        "uv": 11,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -17087,7 +17125,8 @@
       },
       "knownVisitors": [
         "c5a6e629-4c90-4b40-abfc-48ffeebf0391",
-        "f55e0e1f-6261-4d49-86ba-780e81a84577"
+        "f55e0e1f-6261-4d49-86ba-780e81a84577",
+        "24c5b658-e3fa-4957-ad7d-c7aa03c6be05"
       ]
     },
     "og-image-studio": {
@@ -25629,6 +25668,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "24c5b658-e3fa-4957-ad7d-c7aa03c6be05",
+      "siteId": "nomad-cities",
+      "firstSeen": "2026-12-13T13:23:11.786Z",
+      "lastSeen": "2026-12-13T13:23:11.786Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/New_York"
+    },
     {
       "visitorId": "0497754d-6da2-4f74-8c46-ec7a9b7ab607",
       "siteId": "habit-tracker",
