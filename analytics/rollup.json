@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T03:12:31.612Z",
+  "updatedAt": "2026-12-13T07:24:02.683Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -13037,11 +13037,49 @@
             "dcb5df09-4f2f-42c7-8c60-4baad4305717": 1,
             "35d5aba5-2a24-418b-a020-044bb3b0cc99": 1
           }
+        },
+        "2026-12-13": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "5628cdc4-ebc9-4166-b118-5d20ca96b8a1"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "desktop": 1
+            },
+            "locales": {
+              "en": 1
+            },
+            "timezones": {
+              "America/New_York": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "15": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "5628cdc4-ebc9-4166-b118-5d20ca96b8a1": 1
+          }
         }
       },
       "totals": {
-        "pv": 4,
-        "uv": 4,
+        "pv": 5,
+        "uv": 5,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -13061,7 +13099,8 @@
       },
       "knownVisitors": [
         "dcb5df09-4f2f-42c7-8c60-4baad4305717",
-        "35d5aba5-2a24-418b-a020-044bb3b0cc99"
+        "35d5aba5-2a24-418b-a020-044bb3b0cc99",
+        "5628cdc4-ebc9-4166-b118-5d20ca96b8a1"
       ]
     },
     "incident-ai": {
@@ -25545,6 +25584,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "5628cdc4-ebc9-4166-b118-5d20ca96b8a1",
+      "siteId": "habit-tracker",
+      "firstSeen": "2026-12-13T07:24:02.265Z",
+      "lastSeen": "2026-12-13T07:24:02.265Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/New_York"
+    },
     {
       "visitorId": "ce21373d-f939-44f0-82e2-70dc04757f4a",
       "siteId": "visa-guide",
