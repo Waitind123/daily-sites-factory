@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T23:45:58.877Z",
+  "updatedAt": "2026-12-13T00:06:07.996Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -5419,11 +5419,49 @@
             "health-watch-1794452256723": 1,
             "health-watch-1794481407617": 1
           }
+        },
+        "2026-12-13": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "health-watch-1797120367625"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "unknown": 1
+            },
+            "locales": {
+              "unknown": 1
+            },
+            "timezones": {
+              "unknown": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "8": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "health-watch-1797120367625": 1
+          }
         }
       },
       "totals": {
-        "pv": 758,
-        "uv": 720,
+        "pv": 759,
+        "uv": 721,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -5440,7 +5478,10 @@
         "guideCount": 1,
         "lastChecked": "2026-12-12T16:45:20.659Z",
         "score": 100
-      }
+      },
+      "knownVisitors": [
+        "health-watch-1797120367625"
+      ]
     },
     "affiliate-pulse": {
       "url": "https://affiliate-pulse.vercel.app",
@@ -25463,6 +25504,13 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "health-watch-1797120367625",
+      "siteId": "feature-vote",
+      "firstSeen": "2026-12-13T00:06:07.696Z",
+      "lastSeen": "2026-12-13T00:06:07.696Z",
+      "pageviews": 1
+    },
     {
       "visitorId": "f55e0e1f-6261-4d49-86ba-780e81a84577",
       "siteId": "nomad-cities",
