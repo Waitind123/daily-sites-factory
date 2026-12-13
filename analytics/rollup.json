@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T00:06:07.996Z",
+  "updatedAt": "2026-12-13T03:12:31.612Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -24792,11 +24792,49 @@
           "visitorHits": {
             "b4da2aed-6053-4039-8c32-d2a3bf7c4e33": 1
           }
+        },
+        "2026-12-13": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "ce21373d-f939-44f0-82e2-70dc04757f4a"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "desktop": 1
+            },
+            "locales": {
+              "en": 1
+            },
+            "timezones": {
+              "America/New_York": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "11": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "ce21373d-f939-44f0-82e2-70dc04757f4a": 1
+          }
         }
       },
       "totals": {
-        "pv": 1,
-        "uv": 1,
+        "pv": 2,
+        "uv": 2,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -24813,7 +24851,10 @@
         "guideCount": 1,
         "lastChecked": "2026-12-12T16:46:15.488Z",
         "score": 100
-      }
+      },
+      "knownVisitors": [
+        "ce21373d-f939-44f0-82e2-70dc04757f4a"
+      ]
     },
     "visa-live": {
       "url": "https://visa-live.vercel.app",
@@ -25504,6 +25545,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "ce21373d-f939-44f0-82e2-70dc04757f4a",
+      "siteId": "visa-guide",
+      "firstSeen": "2026-12-13T03:12:31.238Z",
+      "lastSeen": "2026-12-13T03:12:31.238Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/New_York"
+    },
     {
       "visitorId": "health-watch-1797120367625",
       "siteId": "feature-vote",
