@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T09:38:24.859Z",
+  "updatedAt": "2026-12-13T09:52:31.708Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -13080,47 +13080,50 @@
           }
         },
         "2026-12-13": {
-          "pv": 1,
-          "uv": 1,
+          "pv": 2,
+          "uv": 2,
           "trial": 0,
           "checkout": 0,
           "purchase": 0,
           "visitors": [
-            "5628cdc4-ebc9-4166-b118-5d20ca96b8a1"
+            "5628cdc4-ebc9-4166-b118-5d20ca96b8a1",
+            "0497754d-6da2-4f74-8c46-ec7a9b7ab607"
           ],
           "audience": {
             "referrers": {
-              "直接访问": 1
+              "直接访问": 2
             },
             "paths": {
-              "/": 1
+              "/": 2
             },
             "devices": {
-              "desktop": 1
+              "desktop": 2
             },
             "locales": {
-              "en": 1
+              "en": 2
             },
             "timezones": {
-              "America/New_York": 1
+              "America/New_York": 2
             },
             "utmSources": {},
             "hours": {
-              "15": 1
+              "15": 1,
+              "17": 1
             },
             "visitorTypes": {
-              "new": 1,
+              "new": 2,
               "returning": 0
             }
           },
           "visitorHits": {
-            "5628cdc4-ebc9-4166-b118-5d20ca96b8a1": 1
+            "5628cdc4-ebc9-4166-b118-5d20ca96b8a1": 1,
+            "0497754d-6da2-4f74-8c46-ec7a9b7ab607": 1
           }
         }
       },
       "totals": {
-        "pv": 5,
-        "uv": 5,
+        "pv": 6,
+        "uv": 6,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -13141,7 +13144,8 @@
       "knownVisitors": [
         "dcb5df09-4f2f-42c7-8c60-4baad4305717",
         "35d5aba5-2a24-418b-a020-044bb3b0cc99",
-        "5628cdc4-ebc9-4166-b118-5d20ca96b8a1"
+        "5628cdc4-ebc9-4166-b118-5d20ca96b8a1",
+        "0497754d-6da2-4f74-8c46-ec7a9b7ab607"
       ]
     },
     "incident-ai": {
@@ -25625,6 +25629,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "0497754d-6da2-4f74-8c46-ec7a9b7ab607",
+      "siteId": "habit-tracker",
+      "firstSeen": "2026-12-13T09:52:31.284Z",
+      "lastSeen": "2026-12-13T09:52:31.284Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/New_York"
+    },
     {
       "visitorId": "510af6ba-fbab-40ad-a428-d0793bec4322",
       "siteId": "coworking-pass",
