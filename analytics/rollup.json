@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T19:29:46.969Z",
+  "updatedAt": "2026-12-14T20:38:17.312Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -25163,8 +25163,8 @@
           }
         },
         "2026-12-14": {
-          "pv": 4,
-          "uv": 4,
+          "pv": 5,
+          "uv": 5,
           "trial": 0,
           "checkout": 0,
           "purchase": 0,
@@ -25172,33 +25172,35 @@
             "a4c32b90-8b20-4613-8445-1f9901e15a6d",
             "61a98fef-7f7d-4234-8b99-6be8b141a060",
             "a9e7d487-4d93-469b-a59a-11e06e56a2e5",
-            "f4859093-1fa0-4109-a416-bbe928443022"
+            "f4859093-1fa0-4109-a416-bbe928443022",
+            "bab7323a-c76f-425d-9d37-471073942d42"
           ],
           "audience": {
             "referrers": {
-              "直接访问": 4
+              "直接访问": 5
             },
             "paths": {
-              "/": 4
+              "/": 5
             },
             "devices": {
-              "desktop": 4
+              "desktop": 5
             },
             "locales": {
-              "en": 4
+              "en": 5
             },
             "timezones": {
-              "America/New_York": 4
+              "America/New_York": 5
             },
             "utmSources": {},
             "hours": {
               "0": 1,
               "3": 1,
+              "4": 1,
               "15": 1,
               "18": 1
             },
             "visitorTypes": {
-              "new": 4,
+              "new": 5,
               "returning": 0
             }
           },
@@ -25206,13 +25208,14 @@
             "a4c32b90-8b20-4613-8445-1f9901e15a6d": 1,
             "61a98fef-7f7d-4234-8b99-6be8b141a060": 1,
             "a9e7d487-4d93-469b-a59a-11e06e56a2e5": 1,
-            "f4859093-1fa0-4109-a416-bbe928443022": 1
+            "f4859093-1fa0-4109-a416-bbe928443022": 1,
+            "bab7323a-c76f-425d-9d37-471073942d42": 1
           }
         }
       },
       "totals": {
-        "pv": 7,
-        "uv": 7,
+        "pv": 8,
+        "uv": 8,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -25231,7 +25234,8 @@
         "score": 100
       },
       "knownVisitors": [
-        "f4859093-1fa0-4109-a416-bbe928443022"
+        "f4859093-1fa0-4109-a416-bbe928443022",
+        "bab7323a-c76f-425d-9d37-471073942d42"
       ]
     },
     "visa-live": {
@@ -25923,6 +25927,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "bab7323a-c76f-425d-9d37-471073942d42",
+      "siteId": "visa-guide",
+      "firstSeen": "2026-12-14T20:38:16.860Z",
+      "lastSeen": "2026-12-14T20:38:16.860Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/New_York"
+    },
     {
       "visitorId": "f4859093-1fa0-4109-a416-bbe928443022",
       "siteId": "visa-guide",
