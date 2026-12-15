@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T17:09:29.252Z",
+  "updatedAt": "2026-12-15T18:12:23.674Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -12888,11 +12888,49 @@
           "visitorHits": {
             "c4d14681-71c6-4353-a32d-b6327b9e8ce3": 1
           }
+        },
+        "2026-12-15": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "6a54d937-c36a-4c0e-9e32-d5037163c30c"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "mobile": 1
+            },
+            "locales": {
+              "en": 1
+            },
+            "timezones": {
+              "Asia/Shanghai": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "2": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "6a54d937-c36a-4c0e-9e32-d5037163c30c": 1
+          }
         }
       },
       "totals": {
-        "pv": 5,
-        "uv": 5,
+        "pv": 6,
+        "uv": 6,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -12909,7 +12947,10 @@
         "guideCount": 1,
         "lastChecked": "2026-12-14T17:05:54.598Z",
         "score": 100
-      }
+      },
+      "knownVisitors": [
+        "6a54d937-c36a-4c0e-9e32-d5037163c30c"
+      ]
     },
     "funnel-pulse": {
       "url": "https://funnel-pulse-lyart.vercel.app",
@@ -26162,6 +26203,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "6a54d937-c36a-4c0e-9e32-d5037163c30c",
+      "siteId": "freelance-proposal",
+      "firstSeen": "2026-12-15T18:12:23.102Z",
+      "lastSeen": "2026-12-15T18:12:23.102Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "mobile",
+      "timezone": "Asia/Shanghai"
+    },
     {
       "visitorId": "5c1a9109-2cb8-4cd7-84de-e1965b548e20",
       "siteId": "habit-tracker",
