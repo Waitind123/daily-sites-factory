@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T14:59:50.880Z",
+  "updatedAt": "2026-12-16T18:56:03.734Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -5541,47 +5541,50 @@
           }
         },
         "2026-12-16": {
-          "pv": 1,
-          "uv": 1,
+          "pv": 2,
+          "uv": 2,
           "trial": 0,
           "checkout": 0,
           "purchase": 0,
           "visitors": [
-            "health-watch-1797408186717"
+            "health-watch-1797408186717",
+            "health-watch-1797447363429"
           ],
           "audience": {
             "referrers": {
-              "直接访问": 1
+              "直接访问": 2
             },
             "paths": {
-              "/": 1
+              "/": 2
             },
             "devices": {
-              "unknown": 1
+              "unknown": 2
             },
             "locales": {
-              "unknown": 1
+              "unknown": 2
             },
             "timezones": {
-              "unknown": 1
+              "unknown": 2
             },
             "utmSources": {},
             "hours": {
+              "2": 1,
               "16": 1
             },
             "visitorTypes": {
-              "new": 1,
+              "new": 2,
               "returning": 0
             }
           },
           "visitorHits": {
-            "health-watch-1797408186717": 1
+            "health-watch-1797408186717": 1,
+            "health-watch-1797447363429": 1
           }
         }
       },
       "totals": {
-        "pv": 764,
-        "uv": 726,
+        "pv": 765,
+        "uv": 727,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -5598,7 +5601,10 @@
         "guideCount": 1,
         "lastChecked": "2026-12-16T13:21:46.292Z",
         "score": 100
-      }
+      },
+      "knownVisitors": [
+        "health-watch-1797447363429"
+      ]
     },
     "affiliate-pulse": {
       "url": "https://affiliate-pulse.vercel.app",
@@ -26452,6 +26458,13 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "health-watch-1797447363429",
+      "siteId": "feature-vote",
+      "firstSeen": "2026-12-16T18:56:03.530Z",
+      "lastSeen": "2026-12-16T18:56:03.530Z",
+      "pageviews": 1
+    },
     {
       "visitorId": "cfb10928-0a84-48a5-b17c-2119d06a190f",
       "siteId": "dunning-pulse",
