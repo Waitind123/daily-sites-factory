@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T07:39:04.036Z",
+  "updatedAt": "2026-12-16T08:03:06.907Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -5539,11 +5539,49 @@
           "visitorHits": {
             "health-watch-1797353246147": 1
           }
+        },
+        "2026-12-16": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "health-watch-1797408186717"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "unknown": 1
+            },
+            "locales": {
+              "unknown": 1
+            },
+            "timezones": {
+              "unknown": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "16": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "health-watch-1797408186717": 1
+          }
         }
       },
       "totals": {
-        "pv": 763,
-        "uv": 725,
+        "pv": 764,
+        "uv": 726,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -5560,7 +5598,10 @@
         "guideCount": 1,
         "lastChecked": "2026-12-15T21:26:14.689Z",
         "score": 100
-      }
+      },
+      "knownVisitors": [
+        "health-watch-1797408186717"
+      ]
     },
     "affiliate-pulse": {
       "url": "https://affiliate-pulse.vercel.app",
@@ -26359,6 +26400,13 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "health-watch-1797408186717",
+      "siteId": "feature-vote",
+      "firstSeen": "2026-12-16T08:03:06.750Z",
+      "lastSeen": "2026-12-16T08:03:06.750Z",
+      "pageviews": 1
+    },
     {
       "visitorId": "06e19e39-45ac-430c-8e7f-332ad4938cac",
       "siteId": "visa-guide",
