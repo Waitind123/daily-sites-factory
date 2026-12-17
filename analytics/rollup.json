@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T21:29:52.601Z",
+  "updatedAt": "2026-12-17T00:56:16.622Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -5580,11 +5580,49 @@
             "health-watch-1797408186717": 1,
             "health-watch-1797447363429": 1
           }
+        },
+        "2026-12-17": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "health-watch-1797468976388"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "unknown": 1
+            },
+            "locales": {
+              "unknown": 1
+            },
+            "timezones": {
+              "unknown": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "8": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "health-watch-1797468976388": 1
+          }
         }
       },
       "totals": {
-        "pv": 765,
-        "uv": 727,
+        "pv": 766,
+        "uv": 728,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -5603,7 +5641,8 @@
         "score": 100
       },
       "knownVisitors": [
-        "health-watch-1797447363429"
+        "health-watch-1797447363429",
+        "health-watch-1797468976388"
       ]
     },
     "affiliate-pulse": {
@@ -26462,6 +26501,13 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "health-watch-1797468976388",
+      "siteId": "feature-vote",
+      "firstSeen": "2026-12-17T00:56:16.462Z",
+      "lastSeen": "2026-12-17T00:56:16.462Z",
+      "pageviews": 1
+    },
     {
       "visitorId": "058f7b80-68a2-4797-abef-854cb6fac9de",
       "siteId": "dunning-pulse",
