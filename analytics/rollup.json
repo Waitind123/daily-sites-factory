@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T14:26:02.249Z",
+  "updatedAt": "2026-12-17T14:28:49.538Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -5582,53 +5582,50 @@
           }
         },
         "2026-12-17": {
-          "pv": 3,
-          "uv": 3,
+          "pv": 2,
+          "uv": 2,
           "trial": 0,
           "checkout": 0,
           "purchase": 0,
           "visitors": [
             "health-watch-1797468976388",
-            "health-watch-1797491807112",
-            "health-watch-1797517561969"
+            "health-watch-1797491807112"
           ],
           "audience": {
             "referrers": {
-              "直接访问": 3
+              "直接访问": 2
             },
             "paths": {
-              "/": 3
+              "/": 2
             },
             "devices": {
-              "unknown": 3
+              "unknown": 2
             },
             "locales": {
-              "unknown": 3
+              "unknown": 2
             },
             "timezones": {
-              "unknown": 3
+              "unknown": 2
             },
             "utmSources": {},
             "hours": {
               "8": 1,
-              "15": 1,
-              "22": 1
+              "15": 1
             },
             "visitorTypes": {
-              "new": 3,
+              "new": 2,
               "returning": 0
             }
           },
           "visitorHits": {
             "health-watch-1797468976388": 1,
-            "health-watch-1797491807112": 1,
-            "health-watch-1797517561969": 1
+            "health-watch-1797491807112": 1
           }
         }
       },
       "totals": {
-        "pv": 768,
-        "uv": 730,
+        "pv": 767,
+        "uv": 729,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -5645,10 +5642,7 @@
         "guideCount": 1,
         "lastChecked": "2026-12-17T08:16:29.473Z",
         "score": 100
-      },
-      "knownVisitors": [
-        "health-watch-1797517561969"
-      ]
+      }
     },
     "affiliate-pulse": {
       "url": "https://affiliate-pulse.vercel.app",
@@ -25978,11 +25972,49 @@
             "a5a1c9d1-b452-42d8-8ad8-531b644d8f61": 1,
             "002353b7-3870-4032-bf44-2a1db6a5fd6d": 1
           }
+        },
+        "2026-12-17": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "f162e633-89e0-475f-adfb-f56e90e000ff"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "desktop": 1
+            },
+            "locales": {
+              "en": 1
+            },
+            "timezones": {
+              "America/New_York": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "22": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "f162e633-89e0-475f-adfb-f56e90e000ff": 1
+          }
         }
       },
       "totals": {
-        "pv": 17,
-        "uv": 17,
+        "pv": 18,
+        "uv": 18,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -25999,7 +26031,10 @@
         "guideCount": 1,
         "lastChecked": "2026-12-17T08:16:59.430Z",
         "score": 100
-      }
+      },
+      "knownVisitors": [
+        "f162e633-89e0-475f-adfb-f56e90e000ff"
+      ]
     },
     "visa-live": {
       "url": "https://visa-live.vercel.app",
@@ -26691,11 +26726,15 @@
   },
   "visitorRegistry": [
     {
-      "visitorId": "health-watch-1797517561969",
-      "siteId": "feature-vote",
-      "firstSeen": "2026-12-17T14:26:02.032Z",
-      "lastSeen": "2026-12-17T14:26:02.032Z",
-      "pageviews": 1
+      "visitorId": "f162e633-89e0-475f-adfb-f56e90e000ff",
+      "siteId": "visa-guide",
+      "firstSeen": "2026-12-17T14:28:49.266Z",
+      "lastSeen": "2026-12-17T14:28:49.266Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/New_York"
     },
     {
       "visitorId": "32226913-d69b-4ab8-9cac-736b52d8d925",
