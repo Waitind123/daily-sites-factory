@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T21:02:45.788Z",
+  "updatedAt": "2026-12-17T21:36:30.366Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -26033,50 +26033,53 @@
           }
         },
         "2026-12-17": {
-          "pv": 2,
-          "uv": 2,
+          "pv": 3,
+          "uv": 3,
           "trial": 0,
           "checkout": 0,
           "purchase": 0,
           "visitors": [
             "f162e633-89e0-475f-adfb-f56e90e000ff",
-            "545b1a24-d301-4387-b6cc-862006477fad"
+            "545b1a24-d301-4387-b6cc-862006477fad",
+            "387ae589-12fd-4f4b-99f7-48e69a01c13e"
           ],
           "audience": {
             "referrers": {
-              "直接访问": 2
+              "直接访问": 3
             },
             "paths": {
-              "/": 2
+              "/": 3
             },
             "devices": {
-              "desktop": 2
+              "desktop": 3
             },
             "locales": {
-              "en": 2
+              "en": 3
             },
             "timezones": {
-              "America/New_York": 2
+              "America/New_York": 3
             },
             "utmSources": {},
             "hours": {
               "3": 1,
+              "5": 1,
               "22": 1
             },
             "visitorTypes": {
-              "new": 2,
+              "new": 3,
               "returning": 0
             }
           },
           "visitorHits": {
             "f162e633-89e0-475f-adfb-f56e90e000ff": 1,
-            "545b1a24-d301-4387-b6cc-862006477fad": 1
+            "545b1a24-d301-4387-b6cc-862006477fad": 1,
+            "387ae589-12fd-4f4b-99f7-48e69a01c13e": 1
           }
         }
       },
       "totals": {
-        "pv": 19,
-        "uv": 19,
+        "pv": 20,
+        "uv": 20,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -26096,7 +26099,8 @@
       },
       "knownVisitors": [
         "f162e633-89e0-475f-adfb-f56e90e000ff",
-        "545b1a24-d301-4387-b6cc-862006477fad"
+        "545b1a24-d301-4387-b6cc-862006477fad",
+        "387ae589-12fd-4f4b-99f7-48e69a01c13e"
       ]
     },
     "visa-live": {
@@ -26788,6 +26792,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "387ae589-12fd-4f4b-99f7-48e69a01c13e",
+      "siteId": "visa-guide",
+      "firstSeen": "2026-12-17T21:36:29.755Z",
+      "lastSeen": "2026-12-17T21:36:29.755Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/New_York"
+    },
     {
       "visitorId": "78f46d07-5d6f-4645-8060-4b3242cb4b35",
       "siteId": "nomad-cities",
