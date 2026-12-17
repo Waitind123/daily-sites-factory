@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T17:52:30.303Z",
+  "updatedAt": "2026-12-17T19:12:42.274Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -13723,47 +13723,50 @@
           }
         },
         "2026-12-17": {
-          "pv": 1,
-          "uv": 1,
+          "pv": 2,
+          "uv": 2,
           "trial": 0,
           "checkout": 0,
           "purchase": 0,
           "visitors": [
-            "01a79097-87c9-4627-bb71-a7b8e147e364"
+            "01a79097-87c9-4627-bb71-a7b8e147e364",
+            "c7fa7a4e-61f6-46d6-be92-3b4fed731c47"
           ],
           "audience": {
             "referrers": {
-              "直接访问": 1
+              "直接访问": 2
             },
             "paths": {
-              "/": 1
+              "/": 2
             },
             "devices": {
-              "desktop": 1
+              "desktop": 2
             },
             "locales": {
-              "en": 1
+              "en": 2
             },
             "timezones": {
-              "America/New_York": 1
+              "America/New_York": 2
             },
             "utmSources": {},
             "hours": {
+              "3": 1,
               "14": 1
             },
             "visitorTypes": {
-              "new": 1,
+              "new": 2,
               "returning": 0
             }
           },
           "visitorHits": {
-            "01a79097-87c9-4627-bb71-a7b8e147e364": 1
+            "01a79097-87c9-4627-bb71-a7b8e147e364": 1,
+            "c7fa7a4e-61f6-46d6-be92-3b4fed731c47": 1
           }
         }
       },
       "totals": {
-        "pv": 21,
-        "uv": 21,
+        "pv": 22,
+        "uv": 22,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -13780,7 +13783,10 @@
         "guideCount": 1,
         "lastChecked": "2026-12-17T08:16:33.166Z",
         "score": 100
-      }
+      },
+      "knownVisitors": [
+        "c7fa7a4e-61f6-46d6-be92-3b4fed731c47"
+      ]
     },
     "incident-ai": {
       "url": "https://incident-ai-seven.vercel.app",
@@ -26731,6 +26737,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "c7fa7a4e-61f6-46d6-be92-3b4fed731c47",
+      "siteId": "habit-tracker",
+      "firstSeen": "2026-12-17T19:12:41.727Z",
+      "lastSeen": "2026-12-17T19:12:41.727Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/New_York"
+    },
     {
       "visitorId": "dc1acf84-2c37-4888-8625-c712adb64da3",
       "siteId": "dunning-pulse",
