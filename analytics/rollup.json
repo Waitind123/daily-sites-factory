@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T01:28:46.656Z",
+  "updatedAt": "2026-12-17T02:04:13.656Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -12658,11 +12658,49 @@
             "cfb10928-0a84-48a5-b17c-2119d06a190f": 1,
             "058f7b80-68a2-4797-abef-854cb6fac9de": 1
           }
+        },
+        "2026-12-17": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "7e504b09-bbd6-4046-816d-4510d3e7caf8"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "desktop": 1
+            },
+            "locales": {
+              "en": 1
+            },
+            "timezones": {
+              "America/New_York": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "10": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "7e504b09-bbd6-4046-816d-4510d3e7caf8": 1
+          }
         }
       },
       "totals": {
-        "pv": 15,
-        "uv": 15,
+        "pv": 16,
+        "uv": 16,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -12682,7 +12720,8 @@
       },
       "knownVisitors": [
         "cfb10928-0a84-48a5-b17c-2119d06a190f",
-        "058f7b80-68a2-4797-abef-854cb6fac9de"
+        "058f7b80-68a2-4797-abef-854cb6fac9de",
+        "7e504b09-bbd6-4046-816d-4510d3e7caf8"
       ]
     },
     "email-pulse": {
@@ -26542,6 +26581,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "7e504b09-bbd6-4046-816d-4510d3e7caf8",
+      "siteId": "dunning-pulse",
+      "firstSeen": "2026-12-17T02:04:13.014Z",
+      "lastSeen": "2026-12-17T02:04:13.014Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/New_York"
+    },
     {
       "visitorId": "8602a02e-c8e2-43b8-8ae1-e0a374e23362",
       "siteId": "remote-jobs",
