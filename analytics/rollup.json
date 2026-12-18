@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T03:41:26.125Z",
+  "updatedAt": "2026-12-18T05:18:59.144Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -5627,11 +5627,49 @@
             "health-watch-1797536663175": 1,
             "health-watch-1797550654576": 1
           }
+        },
+        "2026-12-18": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "health-watch-1797571138921"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "unknown": 1
+            },
+            "locales": {
+              "unknown": 1
+            },
+            "timezones": {
+              "unknown": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "13": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "health-watch-1797571138921": 1
+          }
         }
       },
       "totals": {
-        "pv": 769,
-        "uv": 731,
+        "pv": 770,
+        "uv": 732,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -5651,7 +5689,8 @@
       },
       "knownVisitors": [
         "health-watch-1797536663175",
-        "health-watch-1797550654576"
+        "health-watch-1797550654576",
+        "health-watch-1797571138921"
       ]
     },
     "affiliate-pulse": {
@@ -26920,6 +26959,13 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "health-watch-1797571138921",
+      "siteId": "feature-vote",
+      "firstSeen": "2026-12-18T05:18:58.982Z",
+      "lastSeen": "2026-12-18T05:18:58.982Z",
+      "pageviews": 1
+    },
     {
       "visitorId": "c13b31c8-df64-409e-826d-6e0a09e38209",
       "siteId": "nomad-cities",
