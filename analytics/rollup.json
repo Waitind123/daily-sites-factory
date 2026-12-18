@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T01:56:32.293Z",
+  "updatedAt": "2026-12-18T03:08:27.252Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -13813,47 +13813,50 @@
           }
         },
         "2026-12-18": {
-          "pv": 1,
-          "uv": 1,
+          "pv": 2,
+          "uv": 2,
           "trial": 0,
           "checkout": 0,
           "purchase": 0,
           "visitors": [
-            "5ac6a659-e635-42d3-a1dc-00f4e0c7cb64"
+            "5ac6a659-e635-42d3-a1dc-00f4e0c7cb64",
+            "2e0fb4a7-32ef-4ff0-825c-b75fae296275"
           ],
           "audience": {
             "referrers": {
-              "直接访问": 1
+              "直接访问": 2
             },
             "paths": {
-              "/": 1
+              "/": 2
             },
             "devices": {
-              "desktop": 1
+              "desktop": 2
             },
             "locales": {
-              "en": 1
+              "en": 2
             },
             "timezones": {
-              "America/New_York": 1
+              "America/New_York": 2
             },
             "utmSources": {},
             "hours": {
-              "9": 1
+              "9": 1,
+              "11": 1
             },
             "visitorTypes": {
-              "new": 1,
+              "new": 2,
               "returning": 0
             }
           },
           "visitorHits": {
-            "5ac6a659-e635-42d3-a1dc-00f4e0c7cb64": 1
+            "5ac6a659-e635-42d3-a1dc-00f4e0c7cb64": 1,
+            "2e0fb4a7-32ef-4ff0-825c-b75fae296275": 1
           }
         }
       },
       "totals": {
-        "pv": 23,
-        "uv": 23,
+        "pv": 24,
+        "uv": 24,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -13873,7 +13876,8 @@
       },
       "knownVisitors": [
         "c7fa7a4e-61f6-46d6-be92-3b4fed731c47",
-        "5ac6a659-e635-42d3-a1dc-00f4e0c7cb64"
+        "5ac6a659-e635-42d3-a1dc-00f4e0c7cb64",
+        "2e0fb4a7-32ef-4ff0-825c-b75fae296275"
       ]
     },
     "incident-ai": {
@@ -26874,6 +26878,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "2e0fb4a7-32ef-4ff0-825c-b75fae296275",
+      "siteId": "habit-tracker",
+      "firstSeen": "2026-12-18T03:08:26.713Z",
+      "lastSeen": "2026-12-18T03:08:26.713Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/New_York"
+    },
     {
       "visitorId": "5ac6a659-e635-42d3-a1dc-00f4e0c7cb64",
       "siteId": "habit-tracker",
