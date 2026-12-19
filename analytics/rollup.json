@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T23:37:16.461Z",
+  "updatedAt": "2026-12-19T01:16:25.683Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -5674,11 +5674,49 @@
             "health-watch-1797617208710": 1,
             "health-watch-1797631049051": 1
           }
+        },
+        "2026-12-19": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "health-watch-1797642985475"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "unknown": 1
+            },
+            "locales": {
+              "unknown": 1
+            },
+            "timezones": {
+              "unknown": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "9": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "health-watch-1797642985475": 1
+          }
         }
       },
       "totals": {
-        "pv": 773,
-        "uv": 735,
+        "pv": 774,
+        "uv": 736,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -5699,7 +5737,8 @@
       "knownVisitors": [
         "health-watch-1797597702060",
         "health-watch-1797617208710",
-        "health-watch-1797631049051"
+        "health-watch-1797631049051",
+        "health-watch-1797642985475"
       ]
     },
     "affiliate-pulse": {
@@ -27101,6 +27140,13 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "health-watch-1797642985475",
+      "siteId": "feature-vote",
+      "firstSeen": "2026-12-19T01:16:25.519Z",
+      "lastSeen": "2026-12-19T01:16:25.519Z",
+      "pageviews": 1
+    },
     {
       "visitorId": "2a42ed51-91eb-4970-8b59-35b168db1be0",
       "siteId": "habit-tracker",
