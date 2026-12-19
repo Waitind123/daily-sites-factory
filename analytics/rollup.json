@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T13:34:25.595Z",
+  "updatedAt": "2026-12-19T16:36:11.579Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -12939,52 +12939,55 @@
           }
         },
         "2026-12-19": {
-          "pv": 2,
-          "uv": 2,
+          "pv": 3,
+          "uv": 3,
           "trial": 0,
           "checkout": 0,
           "purchase": 0,
           "visitors": [
             "25c8378a-a610-43fc-8e51-503e298f690d",
-            "317bb619-de57-4f54-9280-cb4cda61a15a"
+            "317bb619-de57-4f54-9280-cb4cda61a15a",
+            "7d1b021a-820c-4f40-a9c7-fcfb66c9076e"
           ],
           "audience": {
             "referrers": {
-              "直接访问": 2
+              "直接访问": 3
             },
             "paths": {
-              "/": 1,
+              "/": 2,
               "/guide/stripe-failed-payment-recovery-dunning": 1
             },
             "devices": {
-              "desktop": 2
+              "desktop": 3
             },
             "locales": {
-              "en": 2
+              "en": 3
             },
             "timezones": {
-              "America/New_York": 1,
+              "America/New_York": 2,
               "America/Los_Angeles": 1
             },
             "utmSources": {},
             "hours": {
+              "0": 1,
               "20": 1,
               "21": 1
             },
             "visitorTypes": {
-              "new": 2,
+              "new": 3,
               "returning": 0
             }
           },
           "visitorHits": {
             "25c8378a-a610-43fc-8e51-503e298f690d": 1,
-            "317bb619-de57-4f54-9280-cb4cda61a15a": 1
+            "317bb619-de57-4f54-9280-cb4cda61a15a": 1,
+            "7d1b021a-820c-4f40-a9c7-fcfb66c9076e": 1
           }
         }
       },
       "totals": {
-        "pv": 29,
-        "uv": 29,
+        "pv": 30,
+        "uv": 30,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -13004,7 +13007,8 @@
       },
       "knownVisitors": [
         "25c8378a-a610-43fc-8e51-503e298f690d",
-        "317bb619-de57-4f54-9280-cb4cda61a15a"
+        "317bb619-de57-4f54-9280-cb4cda61a15a",
+        "7d1b021a-820c-4f40-a9c7-fcfb66c9076e"
       ]
     },
     "email-pulse": {
@@ -27303,6 +27307,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "7d1b021a-820c-4f40-a9c7-fcfb66c9076e",
+      "siteId": "dunning-pulse",
+      "firstSeen": "2026-12-19T16:36:10.978Z",
+      "lastSeen": "2026-12-19T16:36:10.978Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/New_York"
+    },
     {
       "visitorId": "317bb619-de57-4f54-9280-cb4cda61a15a",
       "siteId": "dunning-pulse",
