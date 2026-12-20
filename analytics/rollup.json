@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T12:18:56.755Z",
+  "updatedAt": "2026-12-20T13:24:26.885Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -14205,47 +14205,50 @@
           }
         },
         "2026-12-20": {
-          "pv": 1,
-          "uv": 1,
+          "pv": 2,
+          "uv": 2,
           "trial": 0,
           "checkout": 0,
           "purchase": 0,
           "visitors": [
-            "4540547f-3cf8-4291-81b0-7bccea72c7c6"
+            "4540547f-3cf8-4291-81b0-7bccea72c7c6",
+            "51fce2ac-d8b4-4dd2-99e7-401ad21e5b1f"
           ],
           "audience": {
             "referrers": {
-              "直接访问": 1
+              "直接访问": 2
             },
             "paths": {
-              "/": 1
+              "/": 2
             },
             "devices": {
-              "desktop": 1
+              "desktop": 2
             },
             "locales": {
-              "en": 1
+              "en": 2
             },
             "timezones": {
-              "America/New_York": 1
+              "America/New_York": 2
             },
             "utmSources": {},
             "hours": {
-              "18": 1
+              "18": 1,
+              "21": 1
             },
             "visitorTypes": {
-              "new": 1,
+              "new": 2,
               "returning": 0
             }
           },
           "visitorHits": {
-            "4540547f-3cf8-4291-81b0-7bccea72c7c6": 1
+            "4540547f-3cf8-4291-81b0-7bccea72c7c6": 1,
+            "51fce2ac-d8b4-4dd2-99e7-401ad21e5b1f": 1
           }
         }
       },
       "totals": {
-        "pv": 34,
-        "uv": 34,
+        "pv": 35,
+        "uv": 35,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -14264,7 +14267,8 @@
         "score": 100
       },
       "knownVisitors": [
-        "4540547f-3cf8-4291-81b0-7bccea72c7c6"
+        "4540547f-3cf8-4291-81b0-7bccea72c7c6",
+        "51fce2ac-d8b4-4dd2-99e7-401ad21e5b1f"
       ]
     },
     "incident-ai": {
@@ -27532,6 +27536,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "51fce2ac-d8b4-4dd2-99e7-401ad21e5b1f",
+      "siteId": "habit-tracker",
+      "firstSeen": "2026-12-20T13:24:26.425Z",
+      "lastSeen": "2026-12-20T13:24:26.425Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/New_York"
+    },
     {
       "visitorId": "da3317df-3410-4814-b791-29e9face203e",
       "siteId": "nomad-cities",
