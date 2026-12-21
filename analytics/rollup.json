@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T08:41:01.001Z",
+  "updatedAt": "2026-12-21T09:19:02.041Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -14334,47 +14334,50 @@
           }
         },
         "2026-12-21": {
-          "pv": 1,
-          "uv": 1,
+          "pv": 2,
+          "uv": 2,
           "trial": 0,
           "checkout": 0,
           "purchase": 0,
           "visitors": [
-            "0f9892a7-5064-4c54-8e3a-5f558fa18b59"
+            "0f9892a7-5064-4c54-8e3a-5f558fa18b59",
+            "39291bc6-dcc6-47e0-b708-683f46089984"
           ],
           "audience": {
             "referrers": {
-              "直接访问": 1
+              "直接访问": 2
             },
             "paths": {
-              "/": 1
+              "/": 2
             },
             "devices": {
-              "desktop": 1
+              "desktop": 2
             },
             "locales": {
-              "en": 1
+              "en": 2
             },
             "timezones": {
-              "America/New_York": 1
+              "America/New_York": 2
             },
             "utmSources": {},
             "hours": {
-              "12": 1
+              "12": 1,
+              "17": 1
             },
             "visitorTypes": {
-              "new": 1,
+              "new": 2,
               "returning": 0
             }
           },
           "visitorHits": {
-            "0f9892a7-5064-4c54-8e3a-5f558fa18b59": 1
+            "0f9892a7-5064-4c54-8e3a-5f558fa18b59": 1,
+            "39291bc6-dcc6-47e0-b708-683f46089984": 1
           }
         }
       },
       "totals": {
-        "pv": 37,
-        "uv": 37,
+        "pv": 38,
+        "uv": 38,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -14391,7 +14394,10 @@
         "guideCount": 1,
         "lastChecked": "2026-12-21T08:40:14.528Z",
         "score": 100
-      }
+      },
+      "knownVisitors": [
+        "39291bc6-dcc6-47e0-b708-683f46089984"
+      ]
     },
     "incident-ai": {
       "url": "https://incident-ai-seven.vercel.app",
@@ -27709,6 +27715,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "39291bc6-dcc6-47e0-b708-683f46089984",
+      "siteId": "habit-tracker",
+      "firstSeen": "2026-12-21T09:19:01.330Z",
+      "lastSeen": "2026-12-21T09:19:01.330Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/New_York"
+    },
     {
       "visitorId": "a1ca8cd6-3900-4698-b07c-41d4d5db3566",
       "siteId": "nomad-cities",
