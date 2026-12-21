@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T10:31:47.550Z",
+  "updatedAt": "2026-12-21T10:51:59.817Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -13132,47 +13132,50 @@
           }
         },
         "2026-12-21": {
-          "pv": 1,
-          "uv": 1,
+          "pv": 2,
+          "uv": 2,
           "trial": 0,
           "checkout": 0,
           "purchase": 0,
           "visitors": [
-            "8252106c-a7a6-4b47-9a28-ff3a8b49f843"
+            "8252106c-a7a6-4b47-9a28-ff3a8b49f843",
+            "a1791df2-f7b3-4cb2-99f3-7f2b8a9cef18"
           ],
           "audience": {
             "referrers": {
-              "直接访问": 1
+              "直接访问": 2
             },
             "paths": {
-              "/": 1
+              "/": 2
             },
             "devices": {
-              "desktop": 1
+              "desktop": 2
             },
             "locales": {
-              "en": 1
+              "en": 2
             },
             "timezones": {
-              "America/New_York": 1
+              "America/New_York": 2
             },
             "utmSources": {},
             "hours": {
-              "9": 1
+              "9": 1,
+              "18": 1
             },
             "visitorTypes": {
-              "new": 1,
+              "new": 2,
               "returning": 0
             }
           },
           "visitorHits": {
-            "8252106c-a7a6-4b47-9a28-ff3a8b49f843": 1
+            "8252106c-a7a6-4b47-9a28-ff3a8b49f843": 1,
+            "a1791df2-f7b3-4cb2-99f3-7f2b8a9cef18": 1
           }
         }
       },
       "totals": {
-        "pv": 37,
-        "uv": 37,
+        "pv": 38,
+        "uv": 38,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -13189,7 +13192,10 @@
         "guideCount": 1,
         "lastChecked": "2026-12-21T08:40:06.219Z",
         "score": 90
-      }
+      },
+      "knownVisitors": [
+        "a1791df2-f7b3-4cb2-99f3-7f2b8a9cef18"
+      ]
     },
     "email-pulse": {
       "url": "https://email-pulse.vercel.app",
@@ -27719,6 +27725,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "a1791df2-f7b3-4cb2-99f3-7f2b8a9cef18",
+      "siteId": "dunning-pulse",
+      "firstSeen": "2026-12-21T10:51:59.160Z",
+      "lastSeen": "2026-12-21T10:51:59.160Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/New_York"
+    },
     {
       "visitorId": "319caa8f-6b44-4a73-911f-d989881a5a61",
       "siteId": "habit-tracker",
