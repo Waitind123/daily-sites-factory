@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T01:41:32.315Z",
+  "updatedAt": "2026-12-21T04:09:37.986Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -14306,11 +14306,49 @@
             "51fce2ac-d8b4-4dd2-99e7-401ad21e5b1f": 1,
             "7e0c94ee-d91a-44b8-87c5-22027594b50b": 1
           }
+        },
+        "2026-12-21": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "0f9892a7-5064-4c54-8e3a-5f558fa18b59"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "desktop": 1
+            },
+            "locales": {
+              "en": 1
+            },
+            "timezones": {
+              "America/New_York": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "12": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "0f9892a7-5064-4c54-8e3a-5f558fa18b59": 1
+          }
         }
       },
       "totals": {
-        "pv": 36,
-        "uv": 36,
+        "pv": 37,
+        "uv": 37,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -14331,7 +14369,8 @@
       "knownVisitors": [
         "4540547f-3cf8-4291-81b0-7bccea72c7c6",
         "51fce2ac-d8b4-4dd2-99e7-401ad21e5b1f",
-        "7e0c94ee-d91a-44b8-87c5-22027594b50b"
+        "7e0c94ee-d91a-44b8-87c5-22027594b50b",
+        "0f9892a7-5064-4c54-8e3a-5f558fa18b59"
       ]
     },
     "incident-ai": {
@@ -27615,6 +27654,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "0f9892a7-5064-4c54-8e3a-5f558fa18b59",
+      "siteId": "habit-tracker",
+      "firstSeen": "2026-12-21T04:09:37.361Z",
+      "lastSeen": "2026-12-21T04:09:37.361Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/New_York"
+    },
     {
       "visitorId": "8252106c-a7a6-4b47-9a28-ff3a8b49f843",
       "siteId": "dunning-pulse",
