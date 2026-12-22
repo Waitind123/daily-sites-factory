@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T03:55:17.754Z",
+  "updatedAt": "2026-12-22T05:24:36.184Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -14435,11 +14435,49 @@
             "39291bc6-dcc6-47e0-b708-683f46089984": 1,
             "319caa8f-6b44-4a73-911f-d989881a5a61": 1
           }
+        },
+        "2026-12-22": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "b0c8aa64-16ac-4f06-ad43-8b1e3f2233f2"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "desktop": 1
+            },
+            "locales": {
+              "en": 1
+            },
+            "timezones": {
+              "America/New_York": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "13": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "b0c8aa64-16ac-4f06-ad43-8b1e3f2233f2": 1
+          }
         }
       },
       "totals": {
-        "pv": 39,
-        "uv": 39,
+        "pv": 40,
+        "uv": 40,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -14459,7 +14497,8 @@
       },
       "knownVisitors": [
         "39291bc6-dcc6-47e0-b708-683f46089984",
-        "319caa8f-6b44-4a73-911f-d989881a5a61"
+        "319caa8f-6b44-4a73-911f-d989881a5a61",
+        "b0c8aa64-16ac-4f06-ad43-8b1e3f2233f2"
       ]
     },
     "incident-ai": {
@@ -27879,6 +27918,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "b0c8aa64-16ac-4f06-ad43-8b1e3f2233f2",
+      "siteId": "habit-tracker",
+      "firstSeen": "2026-12-22T05:24:35.516Z",
+      "lastSeen": "2026-12-22T05:24:35.516Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/New_York"
+    },
     {
       "visitorId": "health-watch-1797911717546",
       "siteId": "feature-vote",
