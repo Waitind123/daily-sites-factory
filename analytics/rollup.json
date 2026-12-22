@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T11:02:34.221Z",
+  "updatedAt": "2026-12-22T11:25:21.020Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -8572,11 +8572,49 @@
           "visitorHits": {
             "9f693491-ce81-45c4-b4e7-5e1c21bbc773": 1
           }
+        },
+        "2026-12-22": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "d62431ee-c560-4090-9b90-0e346c41d812"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/guide/linkedin-headshot": 1
+            },
+            "devices": {
+              "desktop": 1
+            },
+            "locales": {
+              "en": 1
+            },
+            "timezones": {
+              "America/Los_Angeles": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "19": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "d62431ee-c560-4090-9b90-0e346c41d812": 1
+          }
         }
       },
       "totals": {
-        "pv": 115,
-        "uv": 113,
+        "pv": 116,
+        "uv": 114,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -8593,7 +8631,10 @@
         "guideCount": 1,
         "lastChecked": "2026-12-22T08:40:17.495Z",
         "score": 90
-      }
+      },
+      "knownVisitors": [
+        "d62431ee-c560-4090-9b90-0e346c41d812"
+      ]
     },
     "ai-overview-rank": {
       "url": "https://ai-overview-rank.vercel.app",
@@ -27940,6 +27981,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "d62431ee-c560-4090-9b90-0e346c41d812",
+      "siteId": "ai-headshots",
+      "firstSeen": "2026-12-22T11:25:20.323Z",
+      "lastSeen": "2026-12-22T11:25:20.323Z",
+      "pageviews": 1,
+      "path": "/guide/linkedin-headshot",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/Los_Angeles"
+    },
     {
       "visitorId": "276beea5-fd31-4461-a2d1-39596c0b9018",
       "siteId": "dunning-pulse",
