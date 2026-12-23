@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T02:00:36.689Z",
+  "updatedAt": "2026-12-23T02:49:03.401Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -27422,47 +27422,49 @@
           }
         },
         "2026-12-23": {
-          "pv": 1,
-          "uv": 1,
+          "pv": 2,
+          "uv": 2,
           "trial": 0,
           "checkout": 0,
           "purchase": 0,
           "visitors": [
-            "9ef602c7-26d0-4b8e-9fcd-56473553b87d"
+            "9ef602c7-26d0-4b8e-9fcd-56473553b87d",
+            "e280cc5b-115b-4ae6-adf2-b182163eddb1"
           ],
           "audience": {
             "referrers": {
-              "直接访问": 1
+              "直接访问": 2
             },
             "paths": {
-              "/": 1
+              "/": 2
             },
             "devices": {
-              "desktop": 1
+              "desktop": 2
             },
             "locales": {
-              "en": 1
+              "en": 2
             },
             "timezones": {
-              "America/New_York": 1
+              "America/New_York": 2
             },
             "utmSources": {},
             "hours": {
-              "10": 1
+              "10": 2
             },
             "visitorTypes": {
-              "new": 1,
+              "new": 2,
               "returning": 0
             }
           },
           "visitorHits": {
-            "9ef602c7-26d0-4b8e-9fcd-56473553b87d": 1
+            "9ef602c7-26d0-4b8e-9fcd-56473553b87d": 1,
+            "e280cc5b-115b-4ae6-adf2-b182163eddb1": 1
           }
         }
       },
       "totals": {
-        "pv": 41,
-        "uv": 41,
+        "pv": 42,
+        "uv": 42,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -27481,7 +27483,8 @@
         "score": 100
       },
       "knownVisitors": [
-        "9ef602c7-26d0-4b8e-9fcd-56473553b87d"
+        "9ef602c7-26d0-4b8e-9fcd-56473553b87d",
+        "e280cc5b-115b-4ae6-adf2-b182163eddb1"
       ]
     },
     "visa-live": {
@@ -28173,6 +28176,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "e280cc5b-115b-4ae6-adf2-b182163eddb1",
+      "siteId": "visa-guide",
+      "firstSeen": "2026-12-23T02:49:02.865Z",
+      "lastSeen": "2026-12-23T02:49:02.865Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/New_York"
+    },
     {
       "visitorId": "9ef602c7-26d0-4b8e-9fcd-56473553b87d",
       "siteId": "visa-guide",
