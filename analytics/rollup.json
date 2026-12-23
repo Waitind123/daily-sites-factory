@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T08:35:04.365Z",
+  "updatedAt": "2026-12-23T09:22:00.925Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -12320,11 +12320,49 @@
           "visitorHits": {
             "510af6ba-fbab-40ad-a428-d0793bec4322": 1
           }
+        },
+        "2026-12-23": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "a535ac5b-bb94-4ed4-932b-ef223722f36c"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/guide/coworking-day-pass-alternative-digital-nomads": 1
+            },
+            "devices": {
+              "tablet": 1
+            },
+            "locales": {
+              "en": 1
+            },
+            "timezones": {
+              "America/New_York": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "17": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "a535ac5b-bb94-4ed4-932b-ef223722f36c": 1
+          }
         }
       },
       "totals": {
-        "pv": 3,
-        "uv": 3,
+        "pv": 4,
+        "uv": 4,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -12341,7 +12379,10 @@
         "guideCount": 1,
         "lastChecked": "2026-12-23T08:34:11.045Z",
         "score": 100
-      }
+      },
+      "knownVisitors": [
+        "a535ac5b-bb94-4ed4-932b-ef223722f36c"
+      ]
     },
     "cron-heartbeat": {
       "url": "https://cron-heartbeat.vercel.app",
@@ -28243,6 +28284,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "a535ac5b-bb94-4ed4-932b-ef223722f36c",
+      "siteId": "coworking-pass",
+      "firstSeen": "2026-12-23T09:22:00.211Z",
+      "lastSeen": "2026-12-23T09:22:00.211Z",
+      "pageviews": 1,
+      "path": "/guide/coworking-day-pass-alternative-digital-nomads",
+      "locale": "en",
+      "device": "tablet",
+      "timezone": "America/New_York"
+    },
     {
       "visitorId": "48cd4dad-d872-4be3-b705-e27297feaa19",
       "siteId": "dunning-pulse",
