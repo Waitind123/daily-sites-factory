@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T05:21:37.000Z",
+  "updatedAt": "2026-12-23T05:30:13.871Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -13352,11 +13352,49 @@
             "812cd543-fa70-4359-987b-a64e92cde1f8": 1,
             "43e1426a-b67f-4576-b14d-c86667d66996": 1
           }
+        },
+        "2026-12-23": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "ca59a66e-2803-4175-b081-0fcf757af129"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "desktop": 1
+            },
+            "locales": {
+              "en": 1
+            },
+            "timezones": {
+              "America/New_York": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "13": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "ca59a66e-2803-4175-b081-0fcf757af129": 1
+          }
         }
       },
       "totals": {
-        "pv": 42,
-        "uv": 42,
+        "pv": 43,
+        "uv": 43,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -13377,7 +13415,8 @@
       "knownVisitors": [
         "276beea5-fd31-4461-a2d1-39596c0b9018",
         "812cd543-fa70-4359-987b-a64e92cde1f8",
-        "43e1426a-b67f-4576-b14d-c86667d66996"
+        "43e1426a-b67f-4576-b14d-c86667d66996",
+        "ca59a66e-2803-4175-b081-0fcf757af129"
       ]
     },
     "email-pulse": {
@@ -28219,6 +28258,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "ca59a66e-2803-4175-b081-0fcf757af129",
+      "siteId": "dunning-pulse",
+      "firstSeen": "2026-12-23T05:30:13.188Z",
+      "lastSeen": "2026-12-23T05:30:13.188Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/New_York"
+    },
     {
       "visitorId": "8b4534b7-3acb-4ed6-a37d-3570dd93df5d",
       "siteId": "nomad-cities",
