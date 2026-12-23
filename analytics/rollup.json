@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T12:28:50.143Z",
+  "updatedAt": "2026-12-23T14:53:04.554Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -5867,50 +5867,53 @@
           }
         },
         "2026-12-23": {
-          "pv": 2,
-          "uv": 2,
+          "pv": 3,
+          "uv": 3,
           "trial": 0,
           "checkout": 0,
           "purchase": 0,
           "visitors": [
             "health-watch-1797985669956",
-            "health-watch-1798010010241"
+            "health-watch-1798010010241",
+            "health-watch-1798037584132"
           ],
           "audience": {
             "referrers": {
-              "直接访问": 2
+              "直接访问": 3
             },
             "paths": {
-              "/": 2
+              "/": 3
             },
             "devices": {
-              "unknown": 2
+              "unknown": 3
             },
             "locales": {
-              "unknown": 2
+              "unknown": 3
             },
             "timezones": {
-              "unknown": 2
+              "unknown": 3
             },
             "utmSources": {},
             "hours": {
               "8": 1,
-              "15": 1
+              "15": 1,
+              "22": 1
             },
             "visitorTypes": {
-              "new": 2,
+              "new": 3,
               "returning": 0
             }
           },
           "visitorHits": {
             "health-watch-1797985669956": 1,
-            "health-watch-1798010010241": 1
+            "health-watch-1798010010241": 1,
+            "health-watch-1798037584132": 1
           }
         }
       },
       "totals": {
-        "pv": 792,
-        "uv": 754,
+        "pv": 793,
+        "uv": 755,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -5927,7 +5930,10 @@
         "guideCount": 1,
         "lastChecked": "2026-12-23T08:34:16.606Z",
         "score": 100
-      }
+      },
+      "knownVisitors": [
+        "health-watch-1798037584132"
+      ]
     },
     "affiliate-pulse": {
       "url": "https://affiliate-pulse.vercel.app",
@@ -28314,6 +28320,13 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "health-watch-1798037584132",
+      "siteId": "feature-vote",
+      "firstSeen": "2026-12-23T14:53:04.199Z",
+      "lastSeen": "2026-12-23T14:53:04.199Z",
+      "pageviews": 1
+    },
     {
       "visitorId": "106ee3d1-f26d-462b-9203-58b08f115649",
       "siteId": "nomad-cities",
