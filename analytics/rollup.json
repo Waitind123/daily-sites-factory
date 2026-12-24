@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T23:05:49.441Z",
+  "updatedAt": "2026-12-24T01:27:39.362Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -5912,11 +5912,49 @@
             "health-watch-1798037584132": 1,
             "health-watch-1798058411055": 1
           }
+        },
+        "2026-12-24": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "health-watch-1798075659034"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "unknown": 1
+            },
+            "locales": {
+              "unknown": 1
+            },
+            "timezones": {
+              "unknown": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "9": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "health-watch-1798075659034": 1
+          }
         }
       },
       "totals": {
-        "pv": 794,
-        "uv": 756,
+        "pv": 795,
+        "uv": 757,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -5936,7 +5974,8 @@
       },
       "knownVisitors": [
         "health-watch-1798037584132",
-        "health-watch-1798058411055"
+        "health-watch-1798058411055",
+        "health-watch-1798075659034"
       ]
     },
     "affiliate-pulse": {
@@ -28376,6 +28415,13 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "health-watch-1798075659034",
+      "siteId": "feature-vote",
+      "firstSeen": "2026-12-24T01:27:39.109Z",
+      "lastSeen": "2026-12-24T01:27:39.109Z",
+      "pageviews": 1
+    },
     {
       "visitorId": "008b2664-cdce-40e1-9ce9-1c8c34cbf2ac",
       "siteId": "dunning-pulse",
