@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T06:14:10.377Z",
+  "updatedAt": "2026-12-25T06:18:38.604Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -19398,11 +19398,49 @@
             "1485b9a8-1cd5-4d6a-8a40-5c29e8fa8e9e": 1,
             "76e9450c-d4b4-4caa-b5b1-ed7ae6fe1ca6": 1
           }
+        },
+        "2026-12-25": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "2c2ec399-aa49-4ea2-9997-e2bcc35e3ed9"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "desktop": 1
+            },
+            "locales": {
+              "en": 1
+            },
+            "timezones": {
+              "America/New_York": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "14": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "2c2ec399-aa49-4ea2-9997-e2bcc35e3ed9": 1
+          }
         }
       },
       "totals": {
-        "pv": 48,
-        "uv": 48,
+        "pv": 49,
+        "uv": 49,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -19419,7 +19457,10 @@
         "guideCount": 1,
         "lastChecked": "2026-12-24T08:32:19.974Z",
         "score": 100
-      }
+      },
+      "knownVisitors": [
+        "2c2ec399-aa49-4ea2-9997-e2bcc35e3ed9"
+      ]
     },
     "og-image-studio": {
       "url": "https://og-image-studio-cyan.vercel.app",
@@ -28556,6 +28597,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "2c2ec399-aa49-4ea2-9997-e2bcc35e3ed9",
+      "siteId": "nomad-cities",
+      "firstSeen": "2026-12-25T06:18:38.083Z",
+      "lastSeen": "2026-12-25T06:18:38.083Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/New_York"
+    },
     {
       "visitorId": "04cbe9ca-1979-45a7-b2d1-d83e56a89a73",
       "siteId": "visa-guide",
