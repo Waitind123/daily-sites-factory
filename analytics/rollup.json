@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T21:58:35.906Z",
+  "updatedAt": "2026-12-25T02:33:07.429Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -5959,11 +5959,49 @@
             "health-watch-1798129736672": 1,
             "health-watch-1798149515695": 1
           }
+        },
+        "2026-12-25": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "health-watch-1798165987076"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "unknown": 1
+            },
+            "locales": {
+              "unknown": 1
+            },
+            "timezones": {
+              "unknown": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "10": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "health-watch-1798165987076": 1
+          }
         }
       },
       "totals": {
-        "pv": 798,
-        "uv": 760,
+        "pv": 799,
+        "uv": 761,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -5984,7 +6022,8 @@
       "knownVisitors": [
         "health-watch-1798102183886",
         "health-watch-1798129736672",
-        "health-watch-1798149515695"
+        "health-watch-1798149515695",
+        "health-watch-1798165987076"
       ]
     },
     "affiliate-pulse": {
@@ -28394,6 +28433,13 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "health-watch-1798165987076",
+      "siteId": "feature-vote",
+      "firstSeen": "2026-12-25T02:33:07.116Z",
+      "lastSeen": "2026-12-25T02:33:07.116Z",
+      "pageviews": 1
+    },
     {
       "visitorId": "health-watch-1798149515695",
       "siteId": "feature-vote",
