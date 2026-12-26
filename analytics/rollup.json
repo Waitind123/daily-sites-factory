@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T04:50:52.870Z",
+  "updatedAt": "2026-12-26T06:07:54.053Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -15009,11 +15009,49 @@
           "visitorHits": {
             "7b0b0b68-0d3d-4730-b999-c0f7010dc140": 1
           }
+        },
+        "2026-12-26": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "6066cb2e-ba8f-4c03-9693-1c3b13e6dea3"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "desktop": 1
+            },
+            "locales": {
+              "en": 1
+            },
+            "timezones": {
+              "America/New_York": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "14": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "6066cb2e-ba8f-4c03-9693-1c3b13e6dea3": 1
+          }
         }
       },
       "totals": {
-        "pv": 50,
-        "uv": 50,
+        "pv": 51,
+        "uv": 51,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -15030,7 +15068,10 @@
         "guideCount": 1,
         "lastChecked": "2026-12-25T08:48:41.812Z",
         "score": 100
-      }
+      },
+      "knownVisitors": [
+        "6066cb2e-ba8f-4c03-9693-1c3b13e6dea3"
+      ]
     },
     "incident-ai": {
       "url": "https://incident-ai-seven.vercel.app",
@@ -28772,6 +28813,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "6066cb2e-ba8f-4c03-9693-1c3b13e6dea3",
+      "siteId": "habit-tracker",
+      "firstSeen": "2026-12-26T06:07:53.490Z",
+      "lastSeen": "2026-12-26T06:07:53.490Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/New_York"
+    },
     {
       "visitorId": "6a7f8f13-746d-4d6f-86c2-ef88caf37d09",
       "siteId": "nomad-cities",
