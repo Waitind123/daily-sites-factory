@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T02:58:15.504Z",
+  "updatedAt": "2026-12-26T04:35:09.579Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -27939,11 +27939,49 @@
           "visitorHits": {
             "04cbe9ca-1979-45a7-b2d1-d83e56a89a73": 1
           }
+        },
+        "2026-12-26": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "dcf412a1-a1a0-41db-8e65-31ef0919287b"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "desktop": 1
+            },
+            "locales": {
+              "en": 1
+            },
+            "timezones": {
+              "America/New_York": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "12": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "dcf412a1-a1a0-41db-8e65-31ef0919287b": 1
+          }
         }
       },
       "totals": {
-        "pv": 49,
-        "uv": 49,
+        "pv": 50,
+        "uv": 50,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -27960,7 +27998,10 @@
         "guideCount": 1,
         "lastChecked": "2026-12-25T08:49:10.448Z",
         "score": 100
-      }
+      },
+      "knownVisitors": [
+        "dcf412a1-a1a0-41db-8e65-31ef0919287b"
+      ]
     },
     "visa-live": {
       "url": "https://visa-live.vercel.app",
@@ -28651,6 +28692,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "dcf412a1-a1a0-41db-8e65-31ef0919287b",
+      "siteId": "visa-guide",
+      "firstSeen": "2026-12-26T04:35:09.042Z",
+      "lastSeen": "2026-12-26T04:35:09.042Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/New_York"
+    },
     {
       "visitorId": "health-watch-1798253895304",
       "siteId": "feature-vote",
