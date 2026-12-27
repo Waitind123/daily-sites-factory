@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T03:12:39.893Z",
+  "updatedAt": "2026-12-27T03:20:46.699Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -28214,11 +28214,49 @@
           "visitorHits": {
             "dcf412a1-a1a0-41db-8e65-31ef0919287b": 1
           }
+        },
+        "2026-12-27": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "9e5ee3ff-b056-4408-bc3f-79b2c637a656"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "desktop": 1
+            },
+            "locales": {
+              "en": 1
+            },
+            "timezones": {
+              "America/New_York": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "11": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "9e5ee3ff-b056-4408-bc3f-79b2c637a656": 1
+          }
         }
       },
       "totals": {
-        "pv": 50,
-        "uv": 50,
+        "pv": 51,
+        "uv": 51,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -28235,7 +28273,10 @@
         "guideCount": 1,
         "lastChecked": "2026-12-26T08:25:34.636Z",
         "score": 100
-      }
+      },
+      "knownVisitors": [
+        "9e5ee3ff-b056-4408-bc3f-79b2c637a656"
+      ]
     },
     "visa-live": {
       "url": "https://visa-live.vercel.app",
@@ -28967,6 +29008,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "9e5ee3ff-b056-4408-bc3f-79b2c637a656",
+      "siteId": "visa-guide",
+      "firstSeen": "2026-12-27T03:20:46.179Z",
+      "lastSeen": "2026-12-27T03:20:46.179Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/New_York"
+    },
     {
       "visitorId": "dc456e4d-77c3-402f-a395-5e6e3e981551",
       "siteId": "dunning-pulse",
