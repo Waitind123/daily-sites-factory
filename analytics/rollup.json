@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T14:27:22.911Z",
+  "updatedAt": "2026-12-27T14:32:26.600Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -6055,50 +6055,53 @@
           }
         },
         "2026-12-27": {
-          "pv": 2,
-          "uv": 2,
+          "pv": 3,
+          "uv": 3,
           "trial": 0,
           "checkout": 0,
           "purchase": 0,
           "visitors": [
             "health-watch-1798332286247",
-            "health-watch-1798355482984"
+            "health-watch-1798355482984",
+            "health-watch-1798381946413"
           ],
           "audience": {
             "referrers": {
-              "直接访问": 2
+              "直接访问": 3
             },
             "paths": {
-              "/": 2
+              "/": 3
             },
             "devices": {
-              "unknown": 2
+              "unknown": 3
             },
             "locales": {
-              "unknown": 2
+              "unknown": 3
             },
             "timezones": {
-              "unknown": 2
+              "unknown": 3
             },
             "utmSources": {},
             "hours": {
               "8": 1,
-              "15": 1
+              "15": 1,
+              "22": 1
             },
             "visitorTypes": {
-              "new": 2,
+              "new": 3,
               "returning": 0
             }
           },
           "visitorHits": {
             "health-watch-1798332286247": 1,
-            "health-watch-1798355482984": 1
+            "health-watch-1798355482984": 1,
+            "health-watch-1798381946413": 1
           }
         }
       },
       "totals": {
-        "pv": 808,
-        "uv": 770,
+        "pv": 809,
+        "uv": 771,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -6115,7 +6118,10 @@
         "guideCount": 1,
         "lastChecked": "2026-12-27T08:30:54.591Z",
         "score": 100
-      }
+      },
+      "knownVisitors": [
+        "health-watch-1798381946413"
+      ]
     },
     "affiliate-pulse": {
       "url": "https://affiliate-pulse.vercel.app",
@@ -29078,6 +29084,13 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "health-watch-1798381946413",
+      "siteId": "feature-vote",
+      "firstSeen": "2026-12-27T14:32:26.444Z",
+      "lastSeen": "2026-12-27T14:32:26.444Z",
+      "pageviews": 1
+    },
     {
       "visitorId": "73ae7f1c-2203-40ef-8203-1eaf8f2fd969",
       "siteId": "dunning-pulse",
