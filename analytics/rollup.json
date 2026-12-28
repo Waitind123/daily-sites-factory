@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T07:14:38.390Z",
+  "updatedAt": "2026-12-28T07:14:52.541Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -20711,11 +20711,49 @@
           "visitorHits": {
             "c5ac6905-b6d7-4b78-9cbb-01883922bc35": 1
           }
+        },
+        "2026-12-28": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "d9f0037c-8ea4-4c5f-bc86-9e078a794759"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "mobile": 1
+            },
+            "locales": {
+              "en": 1
+            },
+            "timezones": {
+              "America/Los_Angeles": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "15": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "d9f0037c-8ea4-4c5f-bc86-9e078a794759": 1
+          }
         }
       },
       "totals": {
-        "pv": 14,
-        "uv": 14,
+        "pv": 15,
+        "uv": 15,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -20732,7 +20770,10 @@
         "guideCount": 1,
         "lastChecked": "2026-12-27T08:31:05.572Z",
         "score": 90
-      }
+      },
+      "knownVisitors": [
+        "d9f0037c-8ea4-4c5f-bc86-9e078a794759"
+      ]
     },
     "pay-once-pulse": {
       "url": "https://pay-once-pulse.vercel.app",
@@ -28883,59 +28924,56 @@
           }
         },
         "2026-12-28": {
-          "pv": 4,
-          "uv": 4,
+          "pv": 3,
+          "uv": 3,
           "trial": 0,
           "checkout": 0,
           "purchase": 0,
           "visitors": [
             "d71d95a0-595a-4bc6-a99f-8acce069e169",
             "99e7fb06-3bee-4355-bc73-2b593df13409",
-            "e833b937-2edf-4eb0-9fb4-4aabd8cc220f",
-            "da06f092-e8b4-43a7-bf6c-a45593b34a0e"
+            "e833b937-2edf-4eb0-9fb4-4aabd8cc220f"
           ],
           "audience": {
             "referrers": {
-              "直接访问": 4
+              "直接访问": 3
             },
             "paths": {
-              "/": 4
+              "/": 3
             },
             "devices": {
               "desktop": 2,
-              "mobile": 2
+              "mobile": 1
             },
             "locales": {
               "es": 2,
-              "en": 2
+              "en": 1
             },
             "timezones": {
               "America/Lima": 1,
-              "America/Los_Angeles": 2,
+              "America/Los_Angeles": 1,
               "America/Cordoba": 1
             },
             "utmSources": {},
             "hours": {
               "13": 1,
-              "14": 2,
-              "15": 1
+              "14": 2
             },
             "visitorTypes": {
-              "new": 4,
+              "new": 3,
               "returning": 0
             }
           },
           "visitorHits": {
             "d71d95a0-595a-4bc6-a99f-8acce069e169": 1,
             "99e7fb06-3bee-4355-bc73-2b593df13409": 1,
-            "e833b937-2edf-4eb0-9fb4-4aabd8cc220f": 1,
-            "da06f092-e8b4-43a7-bf6c-a45593b34a0e": 1
+            "e833b937-2edf-4eb0-9fb4-4aabd8cc220f": 1
           }
         }
       },
       "totals": {
-        "pv": 14,
-        "uv": 10,
+        "pv": 13,
+        "uv": 9,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -28956,8 +28994,7 @@
       "knownVisitors": [
         "d71d95a0-595a-4bc6-a99f-8acce069e169",
         "99e7fb06-3bee-4355-bc73-2b593df13409",
-        "e833b937-2edf-4eb0-9fb4-4aabd8cc220f",
-        "da06f092-e8b4-43a7-bf6c-a45593b34a0e"
+        "e833b937-2edf-4eb0-9fb4-4aabd8cc220f"
       ]
     },
     "visa-tracker": {
@@ -29433,10 +29470,10 @@
   },
   "visitorRegistry": [
     {
-      "visitorId": "da06f092-e8b4-43a7-bf6c-a45593b34a0e",
-      "siteId": "visa-live",
-      "firstSeen": "2026-12-28T07:14:38.231Z",
-      "lastSeen": "2026-12-28T07:14:38.231Z",
+      "visitorId": "d9f0037c-8ea4-4c5f-bc86-9e078a794759",
+      "siteId": "pain-radar",
+      "firstSeen": "2026-12-28T07:14:52.334Z",
+      "lastSeen": "2026-12-28T07:14:52.334Z",
       "pageviews": 1,
       "path": "/",
       "locale": "en",
