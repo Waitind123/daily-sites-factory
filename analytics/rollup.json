@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T05:02:16.081Z",
+  "updatedAt": "2026-12-28T05:43:06.473Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -28838,11 +28838,49 @@
           "visitorHits": {
             "eba33b44-054e-4994-bcd5-3459f8c26a16": 1
           }
+        },
+        "2026-12-28": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "d71d95a0-595a-4bc6-a99f-8acce069e169"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "desktop": 1
+            },
+            "locales": {
+              "es": 1
+            },
+            "timezones": {
+              "America/Lima": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "13": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "d71d95a0-595a-4bc6-a99f-8acce069e169": 1
+          }
         }
       },
       "totals": {
-        "pv": 10,
-        "uv": 6,
+        "pv": 11,
+        "uv": 7,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -28859,7 +28897,10 @@
         "guideCount": 1,
         "lastChecked": "2026-12-27T08:31:25.053Z",
         "score": 100
-      }
+      },
+      "knownVisitors": [
+        "d71d95a0-595a-4bc6-a99f-8acce069e169"
+      ]
     },
     "visa-tracker": {
       "url": "https://visa-tracker-lilac.vercel.app",
@@ -29333,6 +29374,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "d71d95a0-595a-4bc6-a99f-8acce069e169",
+      "siteId": "visa-live",
+      "firstSeen": "2026-12-28T05:43:05.818Z",
+      "lastSeen": "2026-12-28T05:43:05.818Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "es",
+      "device": "desktop",
+      "timezone": "America/Lima"
+    },
     {
       "visitorId": "31e0bf5f-baea-4133-99c7-82a18276e4c9",
       "siteId": "visa-guide",
