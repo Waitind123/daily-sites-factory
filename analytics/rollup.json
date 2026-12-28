@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T07:14:52.541Z",
+  "updatedAt": "2026-12-28T09:09:17.093Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -15310,50 +15310,53 @@
           }
         },
         "2026-12-28": {
-          "pv": 2,
-          "uv": 2,
+          "pv": 3,
+          "uv": 3,
           "trial": 0,
           "checkout": 0,
           "purchase": 0,
           "visitors": [
             "1d0baa83-762c-4b06-947a-047282dfcbb6",
-            "ac9291b0-d5e2-49e9-93a0-f4acf10a4820"
+            "ac9291b0-d5e2-49e9-93a0-f4acf10a4820",
+            "6a380fff-4dd3-4b9b-aa8f-5aa519cb1572"
           ],
           "audience": {
             "referrers": {
-              "直接访问": 2
+              "直接访问": 3
             },
             "paths": {
-              "/": 2
+              "/": 3
             },
             "devices": {
-              "desktop": 2
+              "desktop": 3
             },
             "locales": {
-              "en": 2
+              "en": 3
             },
             "timezones": {
-              "America/New_York": 2
+              "America/New_York": 3
             },
             "utmSources": {},
             "hours": {
               "8": 1,
-              "9": 1
+              "9": 1,
+              "17": 1
             },
             "visitorTypes": {
-              "new": 2,
+              "new": 3,
               "returning": 0
             }
           },
           "visitorHits": {
             "1d0baa83-762c-4b06-947a-047282dfcbb6": 1,
-            "ac9291b0-d5e2-49e9-93a0-f4acf10a4820": 1
+            "ac9291b0-d5e2-49e9-93a0-f4acf10a4820": 1,
+            "6a380fff-4dd3-4b9b-aa8f-5aa519cb1572": 1
           }
         }
       },
       "totals": {
-        "pv": 59,
-        "uv": 59,
+        "pv": 60,
+        "uv": 60,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -15378,7 +15381,8 @@
         "e27f8472-e21b-4b8b-a9ca-0668a6b1b974",
         "cec9ea68-c2cb-46da-83ea-26940f86e57a",
         "1d0baa83-762c-4b06-947a-047282dfcbb6",
-        "ac9291b0-d5e2-49e9-93a0-f4acf10a4820"
+        "ac9291b0-d5e2-49e9-93a0-f4acf10a4820",
+        "6a380fff-4dd3-4b9b-aa8f-5aa519cb1572"
       ]
     },
     "incident-ai": {
@@ -29469,6 +29473,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "6a380fff-4dd3-4b9b-aa8f-5aa519cb1572",
+      "siteId": "habit-tracker",
+      "firstSeen": "2026-12-28T09:09:16.358Z",
+      "lastSeen": "2026-12-28T09:09:16.358Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/New_York"
+    },
     {
       "visitorId": "d9f0037c-8ea4-4c5f-bc86-9e078a794759",
       "siteId": "pain-radar",
