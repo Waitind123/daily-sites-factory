@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T06:24:54.265Z",
+  "updatedAt": "2026-12-28T06:41:43.238Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -28879,53 +28879,56 @@
           }
         },
         "2026-12-28": {
-          "pv": 2,
-          "uv": 2,
+          "pv": 3,
+          "uv": 3,
           "trial": 0,
           "checkout": 0,
           "purchase": 0,
           "visitors": [
             "d71d95a0-595a-4bc6-a99f-8acce069e169",
-            "99e7fb06-3bee-4355-bc73-2b593df13409"
+            "99e7fb06-3bee-4355-bc73-2b593df13409",
+            "e833b937-2edf-4eb0-9fb4-4aabd8cc220f"
           ],
           "audience": {
             "referrers": {
-              "直接访问": 2
+              "直接访问": 3
             },
             "paths": {
-              "/": 2
+              "/": 3
             },
             "devices": {
-              "desktop": 1,
+              "desktop": 2,
               "mobile": 1
             },
             "locales": {
-              "es": 1,
+              "es": 2,
               "en": 1
             },
             "timezones": {
               "America/Lima": 1,
-              "America/Los_Angeles": 1
+              "America/Los_Angeles": 1,
+              "America/Cordoba": 1
             },
             "utmSources": {},
             "hours": {
               "13": 1,
-              "14": 1
+              "14": 2
             },
             "visitorTypes": {
-              "new": 2,
+              "new": 3,
               "returning": 0
             }
           },
           "visitorHits": {
             "d71d95a0-595a-4bc6-a99f-8acce069e169": 1,
-            "99e7fb06-3bee-4355-bc73-2b593df13409": 1
+            "99e7fb06-3bee-4355-bc73-2b593df13409": 1,
+            "e833b937-2edf-4eb0-9fb4-4aabd8cc220f": 1
           }
         }
       },
       "totals": {
-        "pv": 12,
-        "uv": 8,
+        "pv": 13,
+        "uv": 9,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -28945,7 +28948,8 @@
       },
       "knownVisitors": [
         "d71d95a0-595a-4bc6-a99f-8acce069e169",
-        "99e7fb06-3bee-4355-bc73-2b593df13409"
+        "99e7fb06-3bee-4355-bc73-2b593df13409",
+        "e833b937-2edf-4eb0-9fb4-4aabd8cc220f"
       ]
     },
     "visa-tracker": {
@@ -29420,6 +29424,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "e833b937-2edf-4eb0-9fb4-4aabd8cc220f",
+      "siteId": "visa-live",
+      "firstSeen": "2026-12-28T06:41:42.625Z",
+      "lastSeen": "2026-12-28T06:41:42.625Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "es",
+      "device": "desktop",
+      "timezone": "America/Cordoba"
+    },
     {
       "visitorId": "health-watch-1798439094040",
       "siteId": "feature-vote",
