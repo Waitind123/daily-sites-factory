@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T10:05:56.221Z",
+  "updatedAt": "2026-12-29T11:15:35.323Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -24480,11 +24480,49 @@
           "visitorHits": {
             "8602a02e-c8e2-43b8-8ae1-e0a374e23362": 1
           }
+        },
+        "2026-12-29": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "ba9cf3c1-ab67-44b3-96a3-369ba16d2204"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "desktop": 1
+            },
+            "locales": {
+              "en": 1
+            },
+            "timezones": {
+              "America/Los_Angeles": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "19": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "ba9cf3c1-ab67-44b3-96a3-369ba16d2204": 1
+          }
         }
       },
       "totals": {
-        "pv": 88,
-        "uv": 67,
+        "pv": 89,
+        "uv": 68,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -24501,7 +24539,10 @@
         "guideCount": 1,
         "lastChecked": "2026-12-29T09:21:07.191Z",
         "score": 100
-      }
+      },
+      "knownVisitors": [
+        "ba9cf3c1-ab67-44b3-96a3-369ba16d2204"
+      ]
     },
     "review-pulse": {
       "url": "https://review-pulse-two.vercel.app",
@@ -29796,6 +29837,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "ba9cf3c1-ab67-44b3-96a3-369ba16d2204",
+      "siteId": "remote-jobs",
+      "firstSeen": "2026-12-29T11:15:34.743Z",
+      "lastSeen": "2026-12-29T11:15:34.743Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/Los_Angeles"
+    },
     {
       "visitorId": "5e1cf629-e216-42fe-99ee-6e7bd1e4cc73",
       "siteId": "nomad-cities",
