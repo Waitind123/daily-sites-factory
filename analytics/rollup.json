@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T17:58:27.847Z",
+  "updatedAt": "2026-12-29T18:30:36.743Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -29072,8 +29072,8 @@
           }
         },
         "2026-12-29": {
-          "pv": 6,
-          "uv": 6,
+          "pv": 7,
+          "uv": 7,
           "trial": 0,
           "checkout": 0,
           "purchase": 0,
@@ -29083,35 +29083,37 @@
             "f5bb1c9d-b436-46cf-9368-112825b16787",
             "ddf2c57d-72a9-4ca2-ac42-a2c113095ca7",
             "900f2c3b-7748-43c8-8ace-cae2db978c2b",
-            "16c78e82-1af4-49ef-b41c-f1966307d14e"
+            "16c78e82-1af4-49ef-b41c-f1966307d14e",
+            "0ac0c7d2-c812-4880-9ad2-3d034c678216"
           ],
           "audience": {
             "referrers": {
-              "直接访问": 6
+              "直接访问": 7
             },
             "paths": {
-              "/": 6
+              "/": 7
             },
             "devices": {
-              "desktop": 6
+              "desktop": 7
             },
             "locales": {
-              "en": 6
+              "en": 7
             },
             "timezones": {
-              "America/New_York": 6
+              "America/New_York": 7
             },
             "utmSources": {},
             "hours": {
               "0": 1,
               "1": 1,
+              "2": 1,
               "8": 1,
               "12": 1,
               "13": 1,
               "20": 1
             },
             "visitorTypes": {
-              "new": 6,
+              "new": 7,
               "returning": 0
             }
           },
@@ -29121,13 +29123,14 @@
             "f5bb1c9d-b436-46cf-9368-112825b16787": 1,
             "ddf2c57d-72a9-4ca2-ac42-a2c113095ca7": 1,
             "900f2c3b-7748-43c8-8ace-cae2db978c2b": 1,
-            "16c78e82-1af4-49ef-b41c-f1966307d14e": 1
+            "16c78e82-1af4-49ef-b41c-f1966307d14e": 1,
+            "0ac0c7d2-c812-4880-9ad2-3d034c678216": 1
           }
         }
       },
       "totals": {
-        "pv": 73,
-        "uv": 73,
+        "pv": 74,
+        "uv": 74,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -29148,7 +29151,8 @@
       "knownVisitors": [
         "ddf2c57d-72a9-4ca2-ac42-a2c113095ca7",
         "900f2c3b-7748-43c8-8ace-cae2db978c2b",
-        "16c78e82-1af4-49ef-b41c-f1966307d14e"
+        "16c78e82-1af4-49ef-b41c-f1966307d14e",
+        "0ac0c7d2-c812-4880-9ad2-3d034c678216"
       ]
     },
     "visa-live": {
@@ -29967,6 +29971,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "0ac0c7d2-c812-4880-9ad2-3d034c678216",
+      "siteId": "visa-guide",
+      "firstSeen": "2026-12-29T18:30:36.123Z",
+      "lastSeen": "2026-12-29T18:30:36.123Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/New_York"
+    },
     {
       "visitorId": "health-watch-1798567107605",
       "siteId": "feature-vote",
