@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T09:37:26.306Z",
+  "updatedAt": "2026-12-29T09:53:28.292Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -9569,10 +9569,49 @@
     "changelog-hub": {
       "url": "https://changelog-hub-henna.vercel.app",
       "name": "changelog-hub",
-      "daily": {},
+      "daily": {
+        "2026-12-29": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "355106f7-f017-42ee-82ce-d26b4f951662"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "desktop": 1
+            },
+            "locales": {
+              "en": 1
+            },
+            "timezones": {
+              "America/Los_Angeles": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "17": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "355106f7-f017-42ee-82ce-d26b4f951662": 1
+          }
+        }
+      },
       "totals": {
-        "pv": 0,
-        "uv": 0,
+        "pv": 1,
+        "uv": 1,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -9589,7 +9628,10 @@
         "guideCount": 1,
         "lastChecked": "2026-12-29T09:20:34.113Z",
         "score": 100
-      }
+      },
+      "knownVisitors": [
+        "355106f7-f017-42ee-82ce-d26b4f951662"
+      ]
     },
     "churn-pulse": {
       "url": "https://churn-pulse-pi.vercel.app",
@@ -29748,6 +29790,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "355106f7-f017-42ee-82ce-d26b4f951662",
+      "siteId": "changelog-hub",
+      "firstSeen": "2026-12-29T09:53:27.689Z",
+      "lastSeen": "2026-12-29T09:53:27.689Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/Los_Angeles"
+    },
     {
       "visitorId": "17cdba4c-32fb-4a95-ad32-6daf57d21de3",
       "siteId": "cron-heartbeat",
