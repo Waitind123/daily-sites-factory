@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T11:15:35.323Z",
+  "updatedAt": "2026-12-29T11:39:29.371Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -18825,11 +18825,49 @@
           "visitorHits": {
             "32226913-d69b-4ab8-9cac-736b52d8d925": 1
           }
+        },
+        "2026-12-29": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "5c25a5bc-80f2-4b9f-be03-3e62fe022856"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "desktop": 1
+            },
+            "locales": {
+              "en": 1
+            },
+            "timezones": {
+              "America/Los_Angeles": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "19": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "5c25a5bc-80f2-4b9f-be03-3e62fe022856": 1
+          }
         }
       },
       "totals": {
-        "pv": 200,
-        "uv": 170,
+        "pv": 201,
+        "uv": 171,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -18846,7 +18884,10 @@
         "guideCount": 1,
         "lastChecked": "2026-12-29T09:20:50.242Z",
         "score": 90
-      }
+      },
+      "knownVisitors": [
+        "5c25a5bc-80f2-4b9f-be03-3e62fe022856"
+      ]
     },
     "invoice-desk": {
       "url": "https://invoice-desk-three.vercel.app",
@@ -29837,6 +29878,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "5c25a5bc-80f2-4b9f-be03-3e62fe022856",
+      "siteId": "intercom-pulse",
+      "firstSeen": "2026-12-29T11:39:28.672Z",
+      "lastSeen": "2026-12-29T11:39:28.672Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/Los_Angeles"
+    },
     {
       "visitorId": "ba9cf3c1-ab67-44b3-96a3-369ba16d2204",
       "siteId": "remote-jobs",
