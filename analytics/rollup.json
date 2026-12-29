@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T23:40:46.632Z",
+  "updatedAt": "2026-12-29T00:30:27.994Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -28708,11 +28708,49 @@
             "9a3a8ad3-bc60-429f-93c6-cd99147cae50": 1,
             "f6b48772-8fa6-402d-95d0-97c9f15195ed": 1
           }
+        },
+        "2026-12-29": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "893f3454-f09d-4e39-9c4e-f7c8fcbe84c7"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "desktop": 1
+            },
+            "locales": {
+              "en": 1
+            },
+            "timezones": {
+              "America/New_York": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "8": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "893f3454-f09d-4e39-9c4e-f7c8fcbe84c7": 1
+          }
         }
       },
       "totals": {
-        "pv": 67,
-        "uv": 67,
+        "pv": 68,
+        "uv": 68,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -28736,7 +28774,8 @@
         "52480a49-9cde-4450-a38a-c0c2bdfe793a",
         "b0e2656c-1677-438a-b206-e36bca340342",
         "9a3a8ad3-bc60-429f-93c6-cd99147cae50",
-        "f6b48772-8fa6-402d-95d0-97c9f15195ed"
+        "f6b48772-8fa6-402d-95d0-97c9f15195ed",
+        "893f3454-f09d-4e39-9c4e-f7c8fcbe84c7"
       ]
     },
     "visa-live": {
@@ -29513,6 +29552,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "893f3454-f09d-4e39-9c4e-f7c8fcbe84c7",
+      "siteId": "visa-guide",
+      "firstSeen": "2026-12-29T00:30:27.161Z",
+      "lastSeen": "2026-12-29T00:30:27.161Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/New_York"
+    },
     {
       "visitorId": "d303c9dc-5b88-4b83-906a-045d51ada009",
       "siteId": "nomad-cities",
