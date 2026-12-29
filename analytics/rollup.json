@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T17:40:11.370Z",
+  "updatedAt": "2026-12-29T17:52:51.112Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -29897,10 +29897,49 @@
     "zapier-pulse": {
       "url": "https://zapier-pulse.vercel.app",
       "name": "zapier-pulse",
-      "daily": {},
+      "daily": {
+        "2026-12-29": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "80f6ff4f-dc61-4772-9fb8-174f64006fb8"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "desktop": 1
+            },
+            "locales": {
+              "en": 1
+            },
+            "timezones": {
+              "America/Los_Angeles": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "1": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "80f6ff4f-dc61-4772-9fb8-174f64006fb8": 1
+          }
+        }
+      },
       "totals": {
-        "pv": 0,
-        "uv": 0,
+        "pv": 1,
+        "uv": 1,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -29917,10 +29956,24 @@
         "guideCount": 1,
         "lastChecked": "2026-12-29T09:21:25.416Z",
         "score": 100
-      }
+      },
+      "knownVisitors": [
+        "80f6ff4f-dc61-4772-9fb8-174f64006fb8"
+      ]
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "80f6ff4f-dc61-4772-9fb8-174f64006fb8",
+      "siteId": "zapier-pulse",
+      "firstSeen": "2026-12-29T17:52:50.502Z",
+      "lastSeen": "2026-12-29T17:52:50.502Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/Los_Angeles"
+    },
     {
       "visitorId": "16c78e82-1af4-49ef-b41c-f1966307d14e",
       "siteId": "visa-guide",
