@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T06:16:40.476Z",
+  "updatedAt": "2026-12-30T06:20:21.108Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -6191,11 +6191,49 @@
             "health-watch-1798567107605": 1,
             "health-watch-1798587295887": 1
           }
+        },
+        "2026-12-30": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "health-watch-1798611620854"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "unknown": 1
+            },
+            "locales": {
+              "unknown": 1
+            },
+            "timezones": {
+              "unknown": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "14": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "health-watch-1798611620854": 1
+          }
         }
       },
       "totals": {
-        "pv": 817,
-        "uv": 779,
+        "pv": 818,
+        "uv": 780,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -6216,7 +6254,8 @@
       "knownVisitors": [
         "health-watch-1798536662568",
         "health-watch-1798567107605",
-        "health-watch-1798587295887"
+        "health-watch-1798587295887",
+        "health-watch-1798611620854"
       ]
     },
     "affiliate-pulse": {
@@ -30257,6 +30296,13 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "health-watch-1798611620854",
+      "siteId": "feature-vote",
+      "firstSeen": "2026-12-30T06:20:20.932Z",
+      "lastSeen": "2026-12-30T06:20:20.932Z",
+      "pageviews": 1
+    },
     {
       "visitorId": "2e9b1477-dfdd-43ce-b0f8-82337b71c1a7",
       "siteId": "dunning-pulse",
