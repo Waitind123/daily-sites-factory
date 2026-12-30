@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T12:21:39.831Z",
+  "updatedAt": "2026-12-30T14:18:37.930Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -29434,52 +29434,55 @@
           }
         },
         "2026-12-30": {
-          "pv": 3,
-          "uv": 3,
+          "pv": 4,
+          "uv": 4,
           "trial": 0,
           "checkout": 0,
           "purchase": 0,
           "visitors": [
             "aa12d365-c17d-4061-8398-32f36f470f7a",
             "4b4cb7c9-a249-4cf1-ac45-815866612bc4",
-            "cca807d8-a062-46bf-9104-98098ff03b77"
+            "cca807d8-a062-46bf-9104-98098ff03b77",
+            "61452d1f-6992-4f50-9bea-b2862f0efa97"
           ],
           "audience": {
             "referrers": {
-              "直接访问": 3
+              "直接访问": 4
             },
             "paths": {
-              "/": 3
+              "/": 4
             },
             "devices": {
-              "desktop": 3
+              "desktop": 4
             },
             "locales": {
-              "en": 3
+              "en": 4
             },
             "timezones": {
-              "America/New_York": 3
+              "America/New_York": 4
             },
             "utmSources": {},
             "hours": {
               "12": 1,
-              "14": 2
+              "14": 2,
+              "22": 1
             },
             "visitorTypes": {
-              "new": 3,
+              "new": 4,
               "returning": 0
             }
           },
           "visitorHits": {
             "aa12d365-c17d-4061-8398-32f36f470f7a": 1,
             "4b4cb7c9-a249-4cf1-ac45-815866612bc4": 1,
-            "cca807d8-a062-46bf-9104-98098ff03b77": 1
+            "cca807d8-a062-46bf-9104-98098ff03b77": 1,
+            "61452d1f-6992-4f50-9bea-b2862f0efa97": 1
           }
         }
       },
       "totals": {
-        "pv": 77,
-        "uv": 77,
+        "pv": 78,
+        "uv": 78,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -29496,7 +29499,10 @@
         "guideCount": 1,
         "lastChecked": "2026-12-30T09:10:30.429Z",
         "score": 100
-      }
+      },
+      "knownVisitors": [
+        "61452d1f-6992-4f50-9bea-b2862f0efa97"
+      ]
     },
     "visa-live": {
       "url": "https://visa-live.vercel.app",
@@ -30311,6 +30317,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "61452d1f-6992-4f50-9bea-b2862f0efa97",
+      "siteId": "visa-guide",
+      "firstSeen": "2026-12-30T14:18:37.263Z",
+      "lastSeen": "2026-12-30T14:18:37.263Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/New_York"
+    },
     {
       "visitorId": "a76edf5a-ecb9-4f55-8a3c-cfeca0a746a6",
       "siteId": "dunning-pulse",
