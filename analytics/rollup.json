@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T04:17:12.547Z",
+  "updatedAt": "2026-12-30T04:34:57.598Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -18986,11 +18986,49 @@
           "visitorHits": {
             "5c25a5bc-80f2-4b9f-be03-3e62fe022856": 1
           }
+        },
+        "2026-12-30": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "cb786434-b9f0-4fd6-bbd2-b97ac26ae64b"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "mobile": 1
+            },
+            "locales": {
+              "en": 1
+            },
+            "timezones": {
+              "America/Los_Angeles": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "12": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "cb786434-b9f0-4fd6-bbd2-b97ac26ae64b": 1
+          }
         }
       },
       "totals": {
-        "pv": 201,
-        "uv": 171,
+        "pv": 202,
+        "uv": 172,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -19009,7 +19047,8 @@
         "score": 90
       },
       "knownVisitors": [
-        "5c25a5bc-80f2-4b9f-be03-3e62fe022856"
+        "5c25a5bc-80f2-4b9f-be03-3e62fe022856",
+        "cb786434-b9f0-4fd6-bbd2-b97ac26ae64b"
       ]
     },
     "invoice-desk": {
@@ -30163,6 +30202,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "cb786434-b9f0-4fd6-bbd2-b97ac26ae64b",
+      "siteId": "intercom-pulse",
+      "firstSeen": "2026-12-30T04:34:57.037Z",
+      "lastSeen": "2026-12-30T04:34:57.037Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "mobile",
+      "timezone": "America/Los_Angeles"
+    },
     {
       "visitorId": "e29b154d-4abe-4d04-a8f4-27faf239e099",
       "siteId": "dunning-pulse",
