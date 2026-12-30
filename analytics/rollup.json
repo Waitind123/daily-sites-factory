@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T22:06:38.582Z",
+  "updatedAt": "2026-12-30T22:22:41.692Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -14101,8 +14101,8 @@
           }
         },
         "2026-12-30": {
-          "pv": 10,
-          "uv": 10,
+          "pv": 11,
+          "uv": 11,
           "trial": 0,
           "checkout": 0,
           "purchase": 0,
@@ -14116,28 +14116,30 @@
             "a76edf5a-ecb9-4f55-8a3c-cfeca0a746a6",
             "d3211a5f-6c3e-4f6b-b20e-6cd3a798e498",
             "96b48975-b9d7-4ffa-b1c8-5dbb20f2ac9d",
-            "a109de77-1572-4040-8941-eed53c7c51d6"
+            "a109de77-1572-4040-8941-eed53c7c51d6",
+            "cf2f06b0-26ac-4b53-b0eb-ad051ffcce72"
           ],
           "audience": {
             "referrers": {
-              "直接访问": 10
+              "直接访问": 11
             },
             "paths": {
-              "/": 10
+              "/": 11
             },
             "devices": {
-              "desktop": 10
+              "desktop": 11
             },
             "locales": {
-              "en": 10
+              "en": 11
             },
             "timezones": {
-              "America/New_York": 10
+              "America/New_York": 11
             },
             "utmSources": {},
             "hours": {
               "1": 1,
               "2": 2,
+              "6": 1,
               "11": 1,
               "12": 1,
               "14": 3,
@@ -14145,7 +14147,7 @@
               "20": 1
             },
             "visitorTypes": {
-              "new": 10,
+              "new": 11,
               "returning": 0
             }
           },
@@ -14159,13 +14161,14 @@
             "a76edf5a-ecb9-4f55-8a3c-cfeca0a746a6": 1,
             "d3211a5f-6c3e-4f6b-b20e-6cd3a798e498": 1,
             "96b48975-b9d7-4ffa-b1c8-5dbb20f2ac9d": 1,
-            "a109de77-1572-4040-8941-eed53c7c51d6": 1
+            "a109de77-1572-4040-8941-eed53c7c51d6": 1,
+            "cf2f06b0-26ac-4b53-b0eb-ad051ffcce72": 1
           }
         }
       },
       "totals": {
-        "pv": 84,
-        "uv": 84,
+        "pv": 85,
+        "uv": 85,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -14188,7 +14191,8 @@
         "a76edf5a-ecb9-4f55-8a3c-cfeca0a746a6",
         "d3211a5f-6c3e-4f6b-b20e-6cd3a798e498",
         "96b48975-b9d7-4ffa-b1c8-5dbb20f2ac9d",
-        "a109de77-1572-4040-8941-eed53c7c51d6"
+        "a109de77-1572-4040-8941-eed53c7c51d6",
+        "cf2f06b0-26ac-4b53-b0eb-ad051ffcce72"
       ]
     },
     "email-pulse": {
@@ -30433,6 +30437,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "cf2f06b0-26ac-4b53-b0eb-ad051ffcce72",
+      "siteId": "dunning-pulse",
+      "firstSeen": "2026-12-30T22:22:41.065Z",
+      "lastSeen": "2026-12-30T22:22:41.065Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/New_York"
+    },
     {
       "visitorId": "99825e3c-07e3-4459-a95a-fedab49fb3ef",
       "siteId": "habit-tracker",
