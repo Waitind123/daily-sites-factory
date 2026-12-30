@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T12:11:45.574Z",
+  "updatedAt": "2026-12-30T12:12:54.373Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -20563,53 +20563,56 @@
           }
         },
         "2026-12-30": {
-          "pv": 3,
-          "uv": 3,
+          "pv": 4,
+          "uv": 4,
           "trial": 0,
           "checkout": 0,
           "purchase": 0,
           "visitors": [
             "23b7dd36-8247-4e41-a14c-8f5f03a2d2de",
             "ed85b9d3-a06e-419f-8ae6-bf6562c671ba",
-            "289db57f-9d20-4330-b78e-9a2498f5d523"
+            "289db57f-9d20-4330-b78e-9a2498f5d523",
+            "0b9076a0-63a7-48d8-a026-f8cbacafc4d2"
           ],
           "audience": {
             "referrers": {
-              "直接访问": 3
+              "直接访问": 4
             },
             "paths": {
-              "/": 3
+              "/": 4
             },
             "devices": {
-              "desktop": 3
+              "desktop": 4
             },
             "locales": {
-              "en": 3
+              "en": 4
             },
             "timezones": {
-              "America/New_York": 3
+              "America/New_York": 4
             },
             "utmSources": {},
             "hours": {
               "9": 1,
               "14": 1,
-              "19": 1
+              "19": 1,
+              "20": 1
             },
             "visitorTypes": {
-              "new": 3,
+              "new": 4,
               "returning": 0
             }
           },
           "visitorHits": {
             "23b7dd36-8247-4e41-a14c-8f5f03a2d2de": 1,
             "ed85b9d3-a06e-419f-8ae6-bf6562c671ba": 1,
-            "289db57f-9d20-4330-b78e-9a2498f5d523": 1
+            "289db57f-9d20-4330-b78e-9a2498f5d523": 1,
+            "0b9076a0-63a7-48d8-a026-f8cbacafc4d2": 1
           }
         }
       },
       "totals": {
-        "pv": 80,
-        "uv": 80,
+        "pv": 81,
+        "uv": 81,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -20628,7 +20631,8 @@
         "score": 100
       },
       "knownVisitors": [
-        "289db57f-9d20-4330-b78e-9a2498f5d523"
+        "289db57f-9d20-4330-b78e-9a2498f5d523",
+        "0b9076a0-63a7-48d8-a026-f8cbacafc4d2"
       ]
     },
     "og-image-studio": {
@@ -30303,6 +30307,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "0b9076a0-63a7-48d8-a026-f8cbacafc4d2",
+      "siteId": "nomad-cities",
+      "firstSeen": "2026-12-30T12:12:53.795Z",
+      "lastSeen": "2026-12-30T12:12:53.795Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/New_York"
+    },
     {
       "visitorId": "4a5a2f20-db67-4934-8a80-ae571db05a43",
       "siteId": "stripe-pulse-lite",
