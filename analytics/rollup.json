@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T03:34:36.130Z",
+  "updatedAt": "2026-12-30T03:51:36.790Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -21248,11 +21248,49 @@
           "visitorHits": {
             "d9f0037c-8ea4-4c5f-bc86-9e078a794759": 1
           }
+        },
+        "2026-12-30": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "6ccd113b-6e0a-4df4-9da6-0031cb52906a"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "desktop": 1
+            },
+            "locales": {
+              "en": 1
+            },
+            "timezones": {
+              "Europe/Moscow": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "11": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "6ccd113b-6e0a-4df4-9da6-0031cb52906a": 1
+          }
         }
       },
       "totals": {
-        "pv": 15,
-        "uv": 15,
+        "pv": 16,
+        "uv": 16,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -21269,7 +21307,10 @@
         "guideCount": 1,
         "lastChecked": "2026-12-29T09:20:57.620Z",
         "score": 90
-      }
+      },
+      "knownVisitors": [
+        "6ccd113b-6e0a-4df4-9da6-0031cb52906a"
+      ]
     },
     "pay-once-pulse": {
       "url": "https://pay-once-pulse.vercel.app",
@@ -30112,6 +30153,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "6ccd113b-6e0a-4df4-9da6-0031cb52906a",
+      "siteId": "pain-radar",
+      "firstSeen": "2026-12-30T03:51:36.483Z",
+      "lastSeen": "2026-12-30T03:51:36.483Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "Europe/Moscow"
+    },
     {
       "visitorId": "0439a555-8ea3-4f88-88a5-052fccb441c7",
       "siteId": "dunning-pulse",
