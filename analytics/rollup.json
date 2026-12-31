@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T13:30:58.863Z",
+  "updatedAt": "2026-12-31T14:17:40.275Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -21696,11 +21696,49 @@
             "f3ff7e8b-07a5-4f7a-991e-72bb1fb2bf9a": 1,
             "e364cbae-8f4e-4d86-baa6-823a83ff1b2a": 1
           }
+        },
+        "2026-12-31": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "35ced0c7-1dd8-49cd-ae0e-a799a173e35e"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "mobile": 1
+            },
+            "locales": {
+              "en": 1
+            },
+            "timezones": {
+              "America/Los_Angeles": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "22": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "35ced0c7-1dd8-49cd-ae0e-a799a173e35e": 1
+          }
         }
       },
       "totals": {
-        "pv": 18,
-        "uv": 18,
+        "pv": 19,
+        "uv": 19,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -21719,7 +21757,8 @@
         "score": 90
       },
       "knownVisitors": [
-        "e364cbae-8f4e-4d86-baa6-823a83ff1b2a"
+        "e364cbae-8f4e-4d86-baa6-823a83ff1b2a",
+        "35ced0c7-1dd8-49cd-ae0e-a799a173e35e"
       ]
     },
     "pay-once-pulse": {
@@ -30752,6 +30791,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "35ced0c7-1dd8-49cd-ae0e-a799a173e35e",
+      "siteId": "pain-radar",
+      "firstSeen": "2026-12-31T14:17:39.648Z",
+      "lastSeen": "2026-12-31T14:17:39.648Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "mobile",
+      "timezone": "America/Los_Angeles"
+    },
     {
       "visitorId": "da4d0924-89f8-4356-b276-c4e13523ef9c",
       "siteId": "dunning-pulse",
