@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T01:50:49.497Z",
+  "updatedAt": "2026-12-31T02:40:01.950Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -6235,11 +6235,49 @@
             "health-watch-1798643143201": 1,
             "health-watch-1798665639432": 1
           }
+        },
+        "2026-12-31": {
+          "pv": 1,
+          "uv": 1,
+          "trial": 0,
+          "checkout": 0,
+          "purchase": 0,
+          "visitors": [
+            "health-watch-1798684801645"
+          ],
+          "audience": {
+            "referrers": {
+              "直接访问": 1
+            },
+            "paths": {
+              "/": 1
+            },
+            "devices": {
+              "unknown": 1
+            },
+            "locales": {
+              "unknown": 1
+            },
+            "timezones": {
+              "unknown": 1
+            },
+            "utmSources": {},
+            "hours": {
+              "10": 1
+            },
+            "visitorTypes": {
+              "new": 1,
+              "returning": 0
+            }
+          },
+          "visitorHits": {
+            "health-watch-1798684801645": 1
+          }
         }
       },
       "totals": {
-        "pv": 820,
-        "uv": 782,
+        "pv": 821,
+        "uv": 783,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -6259,7 +6297,8 @@
       },
       "knownVisitors": [
         "health-watch-1798643143201",
-        "health-watch-1798665639432"
+        "health-watch-1798665639432",
+        "health-watch-1798684801645"
       ]
     },
     "affiliate-pulse": {
@@ -30566,6 +30605,13 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "health-watch-1798684801645",
+      "siteId": "feature-vote",
+      "firstSeen": "2026-12-31T02:40:01.748Z",
+      "lastSeen": "2026-12-31T02:40:01.748Z",
+      "pageviews": 1
+    },
     {
       "visitorId": "296d4e05-efa0-45dd-8bf7-5dfbff12b9ea",
       "siteId": "dunning-pulse",
