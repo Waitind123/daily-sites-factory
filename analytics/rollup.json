@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T09:08:47.206Z",
+  "updatedAt": "2026-12-31T10:50:33.751Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -6237,47 +6237,50 @@
           }
         },
         "2026-12-31": {
-          "pv": 1,
-          "uv": 1,
+          "pv": 2,
+          "uv": 2,
           "trial": 0,
           "checkout": 0,
           "purchase": 0,
           "visitors": [
-            "health-watch-1798684801645"
+            "health-watch-1798684801645",
+            "health-watch-1798714233525"
           ],
           "audience": {
             "referrers": {
-              "直接访问": 1
+              "直接访问": 2
             },
             "paths": {
-              "/": 1
+              "/": 2
             },
             "devices": {
-              "unknown": 1
+              "unknown": 2
             },
             "locales": {
-              "unknown": 1
+              "unknown": 2
             },
             "timezones": {
-              "unknown": 1
+              "unknown": 2
             },
             "utmSources": {},
             "hours": {
-              "10": 1
+              "10": 1,
+              "18": 1
             },
             "visitorTypes": {
-              "new": 1,
+              "new": 2,
               "returning": 0
             }
           },
           "visitorHits": {
-            "health-watch-1798684801645": 1
+            "health-watch-1798684801645": 1,
+            "health-watch-1798714233525": 1
           }
         }
       },
       "totals": {
-        "pv": 821,
-        "uv": 783,
+        "pv": 822,
+        "uv": 784,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -6298,7 +6301,8 @@
       "knownVisitors": [
         "health-watch-1798643143201",
         "health-watch-1798665639432",
-        "health-watch-1798684801645"
+        "health-watch-1798684801645",
+        "health-watch-1798714233525"
       ]
     },
     "affiliate-pulse": {
@@ -30716,6 +30720,13 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "health-watch-1798714233525",
+      "siteId": "feature-vote",
+      "firstSeen": "2026-12-31T10:50:33.573Z",
+      "lastSeen": "2026-12-31T10:50:33.573Z",
+      "pageviews": 1
+    },
     {
       "visitorId": "7a33ccfc-ba99-4ebf-b3c6-eac270b499d7",
       "siteId": "habit-tracker",
