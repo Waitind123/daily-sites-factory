@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T14:17:40.275Z",
+  "updatedAt": "2026-12-31T14:39:35.290Z",
   "sites": {
     "feature-vote": {
       "url": "https://feature-vote-ten.vercel.app",
@@ -15938,8 +15938,8 @@
           }
         },
         "2026-12-31": {
-          "pv": 4,
-          "uv": 4,
+          "pv": 5,
+          "uv": 5,
           "trial": 0,
           "checkout": 0,
           "purchase": 0,
@@ -15947,32 +15947,34 @@
             "2706480d-5643-4875-9895-6dfdc2dec492",
             "e3f79b88-126c-42b4-bcd0-adddfcc4201b",
             "b6cb1990-d8ab-491a-824d-ca1b02eebfbd",
-            "7a33ccfc-ba99-4ebf-b3c6-eac270b499d7"
+            "7a33ccfc-ba99-4ebf-b3c6-eac270b499d7",
+            "ce44412e-2f6e-432d-8e85-bbbb58f04bc4"
           ],
           "audience": {
             "referrers": {
-              "直接访问": 4
+              "直接访问": 5
             },
             "paths": {
-              "/": 4
+              "/": 5
             },
             "devices": {
-              "desktop": 4
+              "desktop": 5
             },
             "locales": {
-              "en": 4
+              "en": 5
             },
             "timezones": {
-              "America/New_York": 4
+              "America/New_York": 5
             },
             "utmSources": {},
             "hours": {
               "11": 1,
               "13": 2,
-              "17": 1
+              "17": 1,
+              "22": 1
             },
             "visitorTypes": {
-              "new": 4,
+              "new": 5,
               "returning": 0
             }
           },
@@ -15980,13 +15982,14 @@
             "2706480d-5643-4875-9895-6dfdc2dec492": 1,
             "e3f79b88-126c-42b4-bcd0-adddfcc4201b": 1,
             "b6cb1990-d8ab-491a-824d-ca1b02eebfbd": 1,
-            "7a33ccfc-ba99-4ebf-b3c6-eac270b499d7": 1
+            "7a33ccfc-ba99-4ebf-b3c6-eac270b499d7": 1,
+            "ce44412e-2f6e-432d-8e85-bbbb58f04bc4": 1
           }
         }
       },
       "totals": {
-        "pv": 89,
-        "uv": 89,
+        "pv": 90,
+        "uv": 90,
         "trial": 0,
         "checkout": 0,
         "purchase": 0
@@ -16016,7 +16019,8 @@
         "2706480d-5643-4875-9895-6dfdc2dec492",
         "e3f79b88-126c-42b4-bcd0-adddfcc4201b",
         "b6cb1990-d8ab-491a-824d-ca1b02eebfbd",
-        "7a33ccfc-ba99-4ebf-b3c6-eac270b499d7"
+        "7a33ccfc-ba99-4ebf-b3c6-eac270b499d7",
+        "ce44412e-2f6e-432d-8e85-bbbb58f04bc4"
       ]
     },
     "incident-ai": {
@@ -30791,6 +30795,17 @@
     }
   },
   "visitorRegistry": [
+    {
+      "visitorId": "ce44412e-2f6e-432d-8e85-bbbb58f04bc4",
+      "siteId": "habit-tracker",
+      "firstSeen": "2026-12-31T14:39:34.664Z",
+      "lastSeen": "2026-12-31T14:39:34.664Z",
+      "pageviews": 1,
+      "path": "/",
+      "locale": "en",
+      "device": "desktop",
+      "timezone": "America/New_York"
+    },
     {
       "visitorId": "35ced0c7-1dd8-49cd-ae0e-a799a173e35e",
       "siteId": "pain-radar",
